@@ -2,1018 +2,1270 @@
 <html lang="en" class="dark">
 
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Piyush Sanadhya — Staff Software Engineer &amp; Systems Architect</title>
-  <meta name="description"
-    content="Portfolio of Piyush Sanadhya — Staff Software Engineer with 9+ years of experience building resilient distributed microservices, .NET 10 architectures, cloud-native Kubernetes platforms, and AI-assisted engineering workflows.">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Piyush Sanadhya — Staff Software Engineer &amp; Systems Architect</title>
+    <meta name="description"
+        content="Portfolio of Piyush Sanadhya — Staff Software Engineer with 9+ years of experience building resilient distributed microservices, .NET 10 architectures, cloud-native Kubernetes platforms, and AI-assisted engineering workflows.">
 
-  <link rel="shortcut icon" href="img/favicon.ico" type="image/x-icon">
+    <link rel="shortcut icon" href="img/favicon.ico" type="image/x-icon">
 
-  <!-- Google Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
-    rel="stylesheet">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+        rel="stylesheet">
 
-  <!-- Tailwind CSS Play CDN -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      darkMode: 'class',
-      theme: {
-        extend: {
-          fontFamily: {
-            display: ['Space Grotesk', 'system-ui', 'sans-serif'],
-            sans: ['Inter', 'system-ui', 'sans-serif'],
-            mono: ['JetBrains Mono', 'monospace'],
-          },
-          colors: {
-            obsidian: '#060913',
-          }
+    <!-- Tailwind CSS Play CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        display: ['Space Grotesk', 'system-ui', 'sans-serif'],
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    },
+                    colors: {
+                        obsidian: '#060913',
+                    }
+                }
+            }
         }
-      }
-    }
-  </script>
+    </script>
 
-  <!-- Icons: Font Awesome 6.5 & Devicon -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+    <!-- Icons: Font Awesome 6.5 & Devicon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
 
-  <!-- Custom Styles -->
-  <link href="style/mouse.css" rel="stylesheet">
-  <link href="style/modern.css" rel="stylesheet">
+    <!-- Custom Styles -->
+    <link href="style/mouse.css" rel="stylesheet">
+    <link href="style/modern.css" rel="stylesheet">
 </head>
 
 <body class="bg-obsidian text-slate-100 selection:bg-cyan-500/30 selection:text-cyan-200">
 
-  <!-- Top Scroll Progress Bar -->
-  <div id="scroll-progress" aria-hidden="true"></div>
+    <!-- Top Scroll Progress Bar -->
+    <div id="scroll-progress" aria-hidden="true"></div>
 
-  <!-- Floating Glass Navbar -->
-  <header class="fixed top-4 left-0 right-0 z-50 px-4">
-    <nav id="navbar"
-      class="nav-glass max-w-6xl mx-auto rounded-2xl px-4 sm:px-6 py-3 flex items-center justify-between shadow-2xl shadow-black/40">
-      <a href="#home" class="flex items-center gap-2.5 group" data-scroll-to="#home">
-        <span
-          class="inline-flex items-center justify-center w-9 h-9 rounded-xl border border-cyan-400/40 bg-cyan-500/10 font-display font-bold text-base tracking-tight text-white group-hover:border-cyan-400 transition">
-          P<span class="text-cyan-400">S</span>
-        </span>
-        <span class="hidden sm:inline font-display font-semibold text-sm tracking-wide text-slate-200">
-          Piyush Sanadhya
-        </span>
-      </a>
+    <!-- Floating Glass Navbar -->
+    <header class="fixed top-4 left-0 right-0 z-50 px-4">
+        <nav id="navbar"
+            class="nav-glass max-w-6xl mx-auto rounded-2xl px-4 sm:px-6 py-3 flex items-center justify-between shadow-2xl shadow-black/40">
+            <a href="#home" class="flex items-center gap-2.5 group" data-scroll-to="#home">
+                <span
+                    class="inline-flex items-center justify-center w-9 h-9 rounded-xl border border-cyan-400/40 bg-cyan-500/10 font-display font-bold text-base tracking-tight text-white group-hover:border-cyan-400 transition">
+                    P<span class="text-cyan-400">S</span>
+                </span>
+                <span class="hidden sm:inline font-display font-semibold text-sm tracking-wide text-slate-200">
+                    Piyush Sanadhya
+                </span>
+            </a>
 
-      <!-- Desktop Links -->
-      <ul class="hidden md:flex items-center gap-6 text-sm font-medium">
-        <li><a href="#home" class="nav-link-item active inline-flex items-center gap-1.5" data-scroll-to="#home"><i class="fa-solid fa-house text-xs"></i>Home</a></li>
-        <li><a href="#profile" class="nav-link-item inline-flex items-center gap-1.5" data-scroll-to="#profile"><i class="fa-solid fa-user text-xs"></i>Profile</a></li>
-        <li><a href="#impact" class="nav-link-item inline-flex items-center gap-1.5" data-scroll-to="#impact"><i class="fa-solid fa-cubes text-xs"></i>Architecture</a></li>
-        <li><a href="#experience" class="nav-link-item inline-flex items-center gap-1.5" data-scroll-to="#experience"><i class="fa-solid fa-briefcase text-xs"></i>Experience</a></li>
-        <li><a href="#skill" class="nav-link-item inline-flex items-center gap-1.5" data-scroll-to="#skill"><i class="fa-solid fa-layer-group text-xs"></i>Skills</a></li>
-        <li><a href="#contact" class="nav-link-item inline-flex items-center gap-1.5" data-scroll-to="#contact"><i class="fa-solid fa-paper-plane text-xs"></i>Contact</a></li>
-      </ul>
+            <!-- Desktop Links -->
+            <ul class="hidden md:flex items-center gap-6 text-sm font-medium">
+                <li><a href="#home" class="nav-link-item active inline-flex items-center gap-1.5"
+                        data-scroll-to="#home"><i class="fa-solid fa-house text-xs"></i>Home</a></li>
+                <li><a href="#profile" class="nav-link-item inline-flex items-center gap-1.5"
+                        data-scroll-to="#profile"><i class="fa-solid fa-user text-xs"></i>Profile</a></li>
+                <li><a href="#impact" class="nav-link-item inline-flex items-center gap-1.5" data-scroll-to="#impact"><i
+                            class="fa-solid fa-cubes text-xs"></i>Architecture</a></li>
+                <li><a href="#experience" class="nav-link-item inline-flex items-center gap-1.5"
+                        data-scroll-to="#experience"><i class="fa-solid fa-briefcase text-xs"></i>Experience</a></li>
+                <li><a href="#skill" class="nav-link-item inline-flex items-center gap-1.5" data-scroll-to="#skill"><i
+                            class="fa-solid fa-layer-group text-xs"></i>Skills</a></li>
+                <li><a href="#contact" class="nav-link-item inline-flex items-center gap-1.5"
+                        data-scroll-to="#contact"><i class="fa-solid fa-paper-plane text-xs"></i>Contact</a></li>
+            </ul>
 
-      <!-- Right Actions -->
-      <div class="flex items-center gap-2.5">
-        <button id="open-cmd-palette" type="button"
-          class="hidden sm:inline-flex items-center gap-2 px-3 py-1.5 rounded-xl bg-slate-800/80 hover:bg-slate-700/80 border border-slate-700/80 text-xs text-slate-300 font-mono transition"
-          title="Open Command Palette">
-          <i class="fa-solid fa-terminal text-cyan-400 text-[11px]"></i>
-          <span>Quick Jump</span>
-          <kbd class="px-1.5 py-0.5 rounded bg-slate-900 text-slate-400 text-[10px]">Ctrl K</kbd>
-        </button>
+            <!-- Right Actions -->
+            <div class="flex items-center gap-2.5">
+                <button id="open-cmd-palette" type="button"
+                    class="hidden sm:inline-flex items-center gap-2 px-3 py-1.5 rounded-xl bg-slate-800/80 hover:bg-slate-700/80 border border-slate-700/80 text-xs text-slate-300 font-mono transition"
+                    title="Open Command Palette">
+                    <i class="fa-solid fa-terminal text-cyan-400 text-[11px]"></i>
+                    <span>Quick Jump</span>
+                    <kbd class="px-1.5 py-0.5 rounded bg-slate-900 text-slate-400 text-[10px]">Ctrl K</kbd>
+                </button>
 
-        <a href="pdf/Piyush's Resume.pdf" target="_blank" rel="noopener noreferrer"
-          class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-cyan-500/15 hover:bg-cyan-500/25 border border-cyan-400/40 text-cyan-300 text-xs font-semibold transition">
-          <i class="fa-regular fa-file-pdf"></i>
-          <span>Resume</span>
-        </a>
+                <a href="pdf/Piyush's Resume.pdf" target="_blank" rel="noopener noreferrer"
+                    class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-cyan-500/15 hover:bg-cyan-500/25 border border-cyan-400/40 text-cyan-300 text-xs font-semibold transition">
+                    <i class="fa-regular fa-file-pdf"></i>
+                    <span>Resume</span>
+                </a>
 
-        <!-- Mobile Menu Button -->
-        <button id="mobile-menu-btn" type="button"
-          class="md:hidden inline-flex items-center justify-center w-9 h-9 rounded-xl bg-slate-800/80 border border-slate-700 text-slate-200"
-          aria-label="Toggle navigation menu">
-          <i class="fa-solid fa-bars"></i>
-        </button>
-      </div>
-    </nav>
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" type="button"
+                    class="md:hidden inline-flex items-center justify-center w-9 h-9 rounded-xl bg-slate-800/80 border border-slate-700 text-slate-200"
+                    aria-label="Toggle navigation menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </nav>
 
-    <!-- Mobile Dropdown -->
-    <div id="mobile-menu"
-      class="hidden md:hidden nav-glass max-w-6xl mx-auto mt-2 rounded-2xl p-4 flex flex-col gap-2 text-sm font-medium">
-      <a href="#home" class="px-3 py-2 rounded-lg hover:bg-slate-800/70 text-slate-200 flex items-center gap-2.5" data-scroll-to="#home"><i class="fa-solid fa-house text-cyan-400 w-4"></i>Home</a>
-      <a href="#profile" class="px-3 py-2 rounded-lg hover:bg-slate-800/70 text-slate-200 flex items-center gap-2.5" data-scroll-to="#profile"><i class="fa-solid fa-user text-cyan-400 w-4"></i>Profile</a>
-      <a href="#impact" class="px-3 py-2 rounded-lg hover:bg-slate-800/70 text-slate-200 flex items-center gap-2.5" data-scroll-to="#impact"><i class="fa-solid fa-cubes text-indigo-400 w-4"></i>Architecture</a>
-      <a href="#experience" class="px-3 py-2 rounded-lg hover:bg-slate-800/70 text-slate-200 flex items-center gap-2.5" data-scroll-to="#experience"><i class="fa-solid fa-briefcase text-emerald-400 w-4"></i>Experience</a>
-      <a href="#skill" class="px-3 py-2 rounded-lg hover:bg-slate-800/70 text-slate-200 flex items-center gap-2.5" data-scroll-to="#skill"><i class="fa-solid fa-layer-group text-amber-400 w-4"></i>Skills</a>
-      <a href="#contact" class="px-3 py-2 rounded-lg hover:bg-slate-800/70 text-slate-200 flex items-center gap-2.5" data-scroll-to="#contact"><i class="fa-solid fa-paper-plane text-cyan-400 w-4"></i>Contact</a>
-    </div>
-  </header>
+        <!-- Mobile Dropdown -->
+        <div id="mobile-menu"
+            class="hidden md:hidden nav-glass max-w-6xl mx-auto mt-2 rounded-2xl p-4 flex flex-col gap-2 text-sm font-medium">
+            <a href="#home" class="px-3 py-2 rounded-lg hover:bg-slate-800/70 text-slate-200 flex items-center gap-2.5"
+                data-scroll-to="#home"><i class="fa-solid fa-house text-cyan-400 w-4"></i>Home</a>
+            <a href="#profile"
+                class="px-3 py-2 rounded-lg hover:bg-slate-800/70 text-slate-200 flex items-center gap-2.5"
+                data-scroll-to="#profile"><i class="fa-solid fa-user text-cyan-400 w-4"></i>Profile</a>
+            <a href="#impact"
+                class="px-3 py-2 rounded-lg hover:bg-slate-800/70 text-slate-200 flex items-center gap-2.5"
+                data-scroll-to="#impact"><i class="fa-solid fa-cubes text-indigo-400 w-4"></i>Architecture</a>
+            <a href="#experience"
+                class="px-3 py-2 rounded-lg hover:bg-slate-800/70 text-slate-200 flex items-center gap-2.5"
+                data-scroll-to="#experience"><i class="fa-solid fa-briefcase text-emerald-400 w-4"></i>Experience</a>
+            <a href="#skill" class="px-3 py-2 rounded-lg hover:bg-slate-800/70 text-slate-200 flex items-center gap-2.5"
+                data-scroll-to="#skill"><i class="fa-solid fa-layer-group text-amber-400 w-4"></i>Skills</a>
+            <a href="#contact"
+                class="px-3 py-2 rounded-lg hover:bg-slate-800/70 text-slate-200 flex items-center gap-2.5"
+                data-scroll-to="#contact"><i class="fa-solid fa-paper-plane text-cyan-400 w-4"></i>Contact</a>
+        </div>
+    </header>
 
-  <main>
-    <!-- ===================================================================
+    <main>
+        <!-- ===================================================================
          HERO SECTION
          =================================================================== -->
-    <section id="home" class="relative min-h-screen flex items-center justify-center overflow-hidden bg-grid-pattern pt-24 pb-16">
-      <!-- Interactive tsParticles Canvas -->
-      <div id="tsparticles" class="absolute inset-0 z-0"></div>
+        <section id="home"
+            class="relative min-h-screen flex items-center justify-center overflow-hidden bg-grid-pattern pt-24 pb-16">
+            <!-- Interactive tsParticles Canvas -->
+            <div id="tsparticles" class="absolute inset-0 z-0"></div>
 
-      <!-- Ambient Glows -->
-      <div class="glow-orb w-96 h-96 bg-cyan-500/30 -top-24 -left-24"></div>
-      <div class="glow-orb w-96 h-96 bg-indigo-500/25 bottom-0 -right-24"></div>
+            <!-- Ambient Glows -->
+            <div class="glow-orb w-96 h-96 bg-cyan-500/30 -top-24 -left-24"></div>
+            <div class="glow-orb w-96 h-96 bg-indigo-500/25 bottom-0 -right-24"></div>
 
-      <div class="relative z-10 max-w-5xl mx-auto px-6 text-center">
-        <!-- Panda Mascot Homage + Role Pill -->
-        <div class="hero-stagger flex flex-col items-center gap-4 mb-6">
-          <div id="panda" class="relative inline-flex items-center justify-center">
-            <div class="w-20 h-20 rounded-2xl glass-card flex items-center justify-center p-2 float-slow border-cyan-400/30">
-              <img src="img/4-2-animation-png-pic_400x400.png" alt="Panda mascot" class="w-full h-full object-contain">
+            <div class="relative z-10 max-w-5xl mx-auto px-6 text-center">
+                <!-- Panda Mascot Homage + Role Pill -->
+                <div class="hero-stagger flex flex-col items-center gap-4 mb-6">
+                    <div id="panda" class="relative inline-flex items-center justify-center">
+                        <div
+                            class="w-20 h-20 rounded-2xl glass-card flex items-center justify-center p-2 float-slow border-cyan-400/30">
+                            <img src="img/4-2-animation-png-pic_400x400.png" alt="Panda mascot"
+                                class="w-full h-full object-contain">
+                        </div>
+                    </div>
+
+                    <div
+                        class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full glass-card border-cyan-400/30 text-xs sm:text-sm font-medium text-cyan-200">
+                        <span class="relative flex h-2.5 w-2.5">
+                            <span
+                                class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+                            <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-400"></span>
+                        </span>
+                        <img src="img/wd.png" alt="WD" class="w-4 h-4 rounded-sm bg-white p-0.5 object-contain">
+                        <span>Staff Software Engineer @ Western Digital · Bengaluru, India</span>
+                    </div>
+                </div>
+
+                <!-- Name & Dynamic Role -->
+                <h1 class="hero-stagger font-display text-4xl sm:text-6xl md:text-7xl font-bold tracking-tight mb-5">
+                    <span class="text-gradient">Piyush Sanadhya</span>
+                </h1>
+
+                <div class="hero-stagger font-mono text-lg sm:text-2xl text-cyan-300 font-medium min-h-[2.25rem] mb-6">
+                    <i class="fa-solid fa-terminal text-slate-500 text-base mr-2"></i><span id="typed-roles"></span>
+                </div>
+
+                <p class="hero-stagger max-w-2xl mx-auto text-slate-300 text-base sm:text-lg leading-relaxed mb-9">
+                    Architecting resilient, high-concurrency <span class="text-white font-medium">distributed
+                        microservices</span>,
+                    leading zero-downtime <span class="text-cyan-300 font-medium">.NET 6 → 8 → 10</span> modernizations,
+                    and
+                    scaling cloud-native platforms with <span class="text-indigo-300 font-medium">Kubernetes &amp;
+                        AI-assisted workflows</span>.
+                </p>
+
+                <!-- Hero CTAs -->
+                <div class="hero-stagger flex flex-wrap items-center justify-center gap-4 mb-12">
+                    <a href="#experience" data-scroll-to="#experience"
+                        class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-gradient-to-r from-cyan-500 to-indigo-500 hover:from-cyan-400 hover:to-indigo-400 text-slate-950 font-semibold text-sm sm:text-base shadow-lg shadow-cyan-500/25 transition transform hover:-translate-y-0.5">
+                        <i class="fa-solid fa-compass"></i>
+                        <span>Explore My Journey</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                    <a href="#skill" data-scroll-to="#skill"
+                        class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl glass-card hover:border-cyan-400/60 text-slate-100 font-semibold text-sm sm:text-base transition transform hover:-translate-y-0.5">
+                        <i class="fa-solid fa-layer-group text-cyan-400"></i>
+                        <span>Tech Radar</span>
+                    </a>
+                    <a href="#contact" data-scroll-to="#contact"
+                        class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl glass-card hover:border-indigo-400/60 text-slate-100 font-semibold text-sm sm:text-base transition transform hover:-translate-y-0.5">
+                        <i class="fa-regular fa-paper-plane text-indigo-400"></i>
+                        <span>Get in Touch</span>
+                    </a>
+                </div>
+
+
             </div>
-          </div>
+        </section>
 
-          <div
-            class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full glass-card border-cyan-400/30 text-xs sm:text-sm font-medium text-cyan-200">
-            <span class="relative flex h-2.5 w-2.5">
-              <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
-              <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-400"></span>
-            </span>
-            <img src="img/wd.png" alt="WD" class="w-4 h-4 rounded-sm bg-white p-0.5 object-contain">
-            <span>Staff Software Engineer @ Western Digital · Bengaluru, India</span>
-          </div>
-        </div>
-
-        <!-- Name & Dynamic Role -->
-        <h1 class="hero-stagger font-display text-4xl sm:text-6xl md:text-7xl font-bold tracking-tight mb-5">
-          <span class="text-gradient">Piyush Sanadhya</span>
-        </h1>
-
-        <div class="hero-stagger font-mono text-lg sm:text-2xl text-cyan-300 font-medium min-h-[2.25rem] mb-6">
-          <i class="fa-solid fa-terminal text-slate-500 text-base mr-2"></i><span id="typed-roles"></span>
-        </div>
-
-        <p class="hero-stagger max-w-2xl mx-auto text-slate-300 text-base sm:text-lg leading-relaxed mb-9">
-          Architecting resilient, high-concurrency <span class="text-white font-medium">distributed microservices</span>,
-          leading zero-downtime <span class="text-cyan-300 font-medium">.NET 6 → 8 → 10</span> modernizations, and
-          scaling cloud-native platforms with <span class="text-indigo-300 font-medium">Kubernetes &amp; AI-assisted workflows</span>.
-        </p>
-
-        <!-- Hero CTAs -->
-        <div class="hero-stagger flex flex-wrap items-center justify-center gap-4 mb-12">
-          <a href="#experience" data-scroll-to="#experience"
-            class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-gradient-to-r from-cyan-500 to-indigo-500 hover:from-cyan-400 hover:to-indigo-400 text-slate-950 font-semibold text-sm sm:text-base shadow-lg shadow-cyan-500/25 transition transform hover:-translate-y-0.5">
-            <i class="fa-solid fa-compass"></i>
-            <span>Explore My Journey</span>
-            <i class="fa-solid fa-arrow-right"></i>
-          </a>
-          <a href="#skill" data-scroll-to="#skill"
-            class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl glass-card hover:border-cyan-400/60 text-slate-100 font-semibold text-sm sm:text-base transition transform hover:-translate-y-0.5">
-            <i class="fa-solid fa-layer-group text-cyan-400"></i>
-            <span>Tech Radar</span>
-          </a>
-          <a href="#contact" data-scroll-to="#contact"
-            class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl glass-card hover:border-indigo-400/60 text-slate-100 font-semibold text-sm sm:text-base transition transform hover:-translate-y-0.5">
-            <i class="fa-regular fa-paper-plane text-indigo-400"></i>
-            <span>Get in Touch</span>
-          </a>
-        </div>
-
-        <!-- Scroll Down Indicator (reusing mouse.css) -->
-        <div id="scrolldown" class="hero-stagger flex flex-col items-center cursor-pointer" data-scroll-to="#profile">
-          <div class="mouse border-2 rounded-4 border-info mx-auto"></div>
-          <div class="arrow-scroll mx-auto">
-            <span class="border-2 border-end border-bottom border-info"></span>
-            <span class="border-2 border-end border-bottom border-info"></span>
-            <span class="border-2 border-end border-bottom border-info"></span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===================================================================
+        <!-- ===================================================================
          PROFILE & IMPACT METRICS SECTION
          =================================================================== -->
-    <section id="profile" class="relative py-24 px-6 border-t border-slate-800/70 bg-slate-950/60">
-      <div class="max-w-6xl mx-auto">
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-          <!-- Profile Card -->
-          <div class="lg:col-span-5 reveal-up">
-            <div class="glass-card rounded-3xl p-8 text-center relative overflow-hidden">
-              <div class="avatar-ring inline-block mb-5">
-                <img src="img/IMG_0867.JPG" alt="Piyush Sanadhya"
-                  class="w-36 h-36 rounded-full object-cover">
-              </div>
-              <h2 class="font-display text-2xl sm:text-3xl font-bold text-white mb-1">
-                Piyush <span class="text-cyan-400">Sanadhya</span>
-              </h2>
-              <p class="font-mono text-xs uppercase tracking-widest text-indigo-300 mb-4 flex items-center justify-center gap-2">
-                <i class="fa-solid fa-code text-cyan-400"></i> Programmer ·
-                <i class="fa-solid fa-gamepad text-indigo-400"></i> Gamer ·
-                <i class="fa-solid fa-lightbulb text-amber-400"></i> Thinker
-              </p>
-              <p class="text-sm text-slate-400 flex items-center justify-center gap-2 mb-6">
-                <i class="fa-solid fa-location-dot text-cyan-400"></i>
-                Bengaluru, Karnataka, India
-              </p>
+        <section id="profile" class="relative py-24 px-6 border-t border-slate-800/70 bg-slate-950/60">
+            <div class="max-w-6xl mx-auto">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                    <!-- Profile Card -->
+                    <div class="lg:col-span-5 reveal-up">
+                        <div class="glass-card rounded-3xl p-8 text-center relative overflow-hidden">
+                            <div class="avatar-ring inline-block mb-5">
+                                <img src="img/IMG_0867.JPG" alt="Piyush Sanadhya"
+                                    class="w-36 h-36 rounded-full object-cover">
+                            </div>
+                            <h2 class="font-display text-2xl sm:text-3xl font-bold text-white mb-1">
+                                Piyush <span class="text-cyan-400">Sanadhya</span>
+                            </h2>
+                            <p
+                                class="font-mono text-xs uppercase tracking-widest text-indigo-300 mb-4 flex items-center justify-center gap-2">
+                                <i class="fa-solid fa-code text-cyan-400"></i> Programmer ·
+                                <i class="fa-solid fa-gamepad text-indigo-400"></i> Gamer ·
+                                <i class="fa-solid fa-lightbulb text-amber-400"></i> Thinker
+                            </p>
+                            <p class="text-sm text-slate-400 flex items-center justify-center gap-2 mb-6">
+                                <i class="fa-solid fa-location-dot text-cyan-400"></i>
+                                Bengaluru, Karnataka, India
+                            </p>
 
-              <!-- Social Links -->
-              <div class="flex items-center justify-center gap-3">
-                <a href="https://github.com/piyushsanadhya" target="_blank" rel="noopener noreferrer"
-                  class="w-11 h-11 rounded-xl glass-card flex items-center justify-center text-slate-200 hover:text-cyan-300 transition"
-                  aria-label="GitHub">
-                  <i class="fa-brands fa-github text-xl"></i>
-                </a>
-                <a href="https://www.linkedin.com/in/erpiyushsanadhya/" target="_blank" rel="noopener noreferrer"
-                  class="w-11 h-11 rounded-xl glass-card flex items-center justify-center text-slate-200 hover:text-cyan-300 transition"
-                  aria-label="LinkedIn">
-                  <i class="fa-brands fa-linkedin-in text-xl"></i>
-                </a>
-                <a href="https://stackoverflow.com/users/6623590/piyush-sanadhya" target="_blank" rel="noopener noreferrer"
-                  class="w-11 h-11 rounded-xl glass-card flex items-center justify-center text-slate-200 hover:text-amber-400 transition"
-                  aria-label="Stack Overflow">
-                  <i class="fa-brands fa-stack-overflow text-xl"></i>
-                </a>
-                <a href="mailto:piyushsanadhya.ps@gmail.com"
-                  class="w-11 h-11 rounded-xl glass-card flex items-center justify-center text-slate-200 hover:text-emerald-400 transition"
-                  aria-label="Email">
-                  <i class="fa-solid fa-envelope text-xl"></i>
-                </a>
-              </div>
+                            <!-- Social Links -->
+                            <div class="flex items-center justify-center gap-3">
+                                <a href="https://github.com/piyushsanadhya" target="_blank" rel="noopener noreferrer"
+                                    class="w-11 h-11 rounded-xl glass-card flex items-center justify-center text-slate-200 hover:text-cyan-300 transition"
+                                    aria-label="GitHub">
+                                    <i class="fa-brands fa-github text-xl"></i>
+                                </a>
+                                <a href="https://www.linkedin.com/in/erpiyushsanadhya/" target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="w-11 h-11 rounded-xl glass-card flex items-center justify-center text-slate-200 hover:text-cyan-300 transition"
+                                    aria-label="LinkedIn">
+                                    <i class="fa-brands fa-linkedin-in text-xl"></i>
+                                </a>
+                                <a href="https://stackoverflow.com/users/6623590/piyush-sanadhya" target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="w-11 h-11 rounded-xl glass-card flex items-center justify-center text-slate-200 hover:text-amber-400 transition"
+                                    aria-label="Stack Overflow">
+                                    <i class="fa-brands fa-stack-overflow text-xl"></i>
+                                </a>
+                                <a href="mailto:piyushsanadhya.ps@gmail.com"
+                                    class="w-11 h-11 rounded-xl glass-card flex items-center justify-center text-slate-200 hover:text-emerald-400 transition"
+                                    aria-label="Email">
+                                    <i class="fa-solid fa-envelope text-xl"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Narrative & Stat Counters -->
+                    <div class="lg:col-span-7 space-y-6 reveal-up">
+                        <div
+                            class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cyan-500/10 border border-cyan-500/30 text-cyan-300 font-mono text-xs">
+                            <i class="fa-solid fa-id-card"></i>
+                            <span>// ABOUT ME</span>
+                        </div>
+                        <h2 class="font-display text-3xl sm:text-4xl font-bold leading-tight">
+                            Turning complex enterprise systems into <span class="text-gradient-cyan">resilient, scalable
+                                platforms</span>.
+                        </h2>
+                        <p class="text-slate-300 text-base sm:text-lg leading-relaxed">
+                            I'm <span class="text-white font-semibold">Piyush</span>, a Staff Software Engineer with
+                            <span class="text-cyan-300 font-semibold">9+ years</span>
+                            of hands-on experience taking enterprise SaaS platforms and distributed microservices
+                            ecosystems from architecture to production.
+                        </p>
+                        <p class="text-slate-400 text-base leading-relaxed">
+                            I thrive on high-stakes modernizations—like leading consecutive generational <span
+                                class="text-slate-200">.NET 6 → .NET 8 → .NET 10</span>
+                            upgrades with zero downtime—while combining deep architectural rigor (CQRS, Event Sourcing,
+                            Pub/Sub) with modern
+                            <span class="text-indigo-300 font-medium">AI-assisted engineering workflows</span> (Devin,
+                            Windsurf) to elevate team velocity.
+                        </p>
+
+                        <!-- Metrics Grid -->
+                        <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-2">
+                            <div class="glass-card rounded-2xl p-4 text-center">
+                                <i class="fa-solid fa-calendar-check text-cyan-400/80 text-sm mb-1.5"></i>
+                                <div class="font-display text-2xl sm:text-3xl font-bold text-cyan-400">
+                                    <span class="stat-counter" data-target="9">0</span>+
+                                </div>
+                                <div class="text-xs text-slate-400 mt-1">Years Experience</div>
+                            </div>
+                            <div class="glass-card rounded-2xl p-4 text-center">
+                                <i class="fa-solid fa-shield-halved text-emerald-400/80 text-sm mb-1.5"></i>
+                                <div class="font-display text-2xl sm:text-3xl font-bold text-emerald-400">
+                                    99.9%+
+                                </div>
+                                <div class="text-xs text-slate-400 mt-1">High Availability</div>
+                            </div>
+                            <div class="glass-card rounded-2xl p-4 text-center">
+                                <i class="fa-solid fa-rocket text-indigo-400/80 text-sm mb-1.5"></i>
+                                <div class="font-display text-2xl sm:text-3xl font-bold text-indigo-400">
+                                    <span class="stat-counter" data-target="2">0</span>x
+                                </div>
+                                <div class="text-xs text-slate-400 mt-1">.NET Gen Upgrades</div>
+                            </div>
+                            <div class="glass-card rounded-2xl p-4 text-center">
+                                <i class="fa-solid fa-bullseye text-amber-400/80 text-sm mb-1.5"></i>
+                                <div class="font-display text-2xl sm:text-3xl font-bold text-amber-400">
+                                    <span class="stat-counter" data-target="100">0</span>%
+                                </div>
+                                <div class="text-xs text-slate-400 mt-1">On-Time Delivery</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </div>
-          </div>
+        </section>
 
-          <!-- Narrative & Stat Counters -->
-          <div class="lg:col-span-7 space-y-6 reveal-up">
-            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cyan-500/10 border border-cyan-500/30 text-cyan-300 font-mono text-xs">
-              <i class="fa-solid fa-id-card"></i>
-              <span>// ABOUT ME</span>
-            </div>
-            <h2 class="font-display text-3xl sm:text-4xl font-bold leading-tight">
-              Turning complex enterprise systems into <span class="text-gradient-cyan">resilient, scalable platforms</span>.
-            </h2>
-            <p class="text-slate-300 text-base sm:text-lg leading-relaxed">
-              I'm <span class="text-white font-semibold">Piyush</span>, a Staff Software Engineer with <span class="text-cyan-300 font-semibold">9+ years</span>
-              of hands-on experience taking enterprise SaaS platforms and distributed microservices ecosystems from architecture to production.
-            </p>
-            <p class="text-slate-400 text-base leading-relaxed">
-              I thrive on high-stakes modernizations—like leading consecutive generational <span class="text-slate-200">.NET 6 → .NET 8 → .NET 10</span>
-              upgrades with zero downtime—while combining deep architectural rigor (CQRS, Event Sourcing, Pub/Sub) with modern
-              <span class="text-indigo-300 font-medium">AI-assisted engineering workflows</span> (Devin, Windsurf) to elevate team velocity.
-            </p>
-
-            <!-- Metrics Grid -->
-            <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-2">
-              <div class="glass-card rounded-2xl p-4 text-center">
-                <i class="fa-solid fa-calendar-check text-cyan-400/80 text-sm mb-1.5"></i>
-                <div class="font-display text-2xl sm:text-3xl font-bold text-cyan-400">
-                  <span class="stat-counter" data-target="9">0</span>+
-                </div>
-                <div class="text-xs text-slate-400 mt-1">Years Experience</div>
-              </div>
-              <div class="glass-card rounded-2xl p-4 text-center">
-                <i class="fa-solid fa-shield-halved text-emerald-400/80 text-sm mb-1.5"></i>
-                <div class="font-display text-2xl sm:text-3xl font-bold text-emerald-400">
-                  99.9%+
-                </div>
-                <div class="text-xs text-slate-400 mt-1">High Availability</div>
-              </div>
-              <div class="glass-card rounded-2xl p-4 text-center">
-                <i class="fa-solid fa-rocket text-indigo-400/80 text-sm mb-1.5"></i>
-                <div class="font-display text-2xl sm:text-3xl font-bold text-indigo-400">
-                  <span class="stat-counter" data-target="2">0</span>x
-                </div>
-                <div class="text-xs text-slate-400 mt-1">.NET Gen Upgrades</div>
-              </div>
-              <div class="glass-card rounded-2xl p-4 text-center">
-                <i class="fa-solid fa-bullseye text-amber-400/80 text-sm mb-1.5"></i>
-                <div class="font-display text-2xl sm:text-3xl font-bold text-amber-400">
-                  <span class="stat-counter" data-target="100">0</span>%
-                </div>
-                <div class="text-xs text-slate-400 mt-1">On-Time Delivery</div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===================================================================
+        <!-- ===================================================================
          WHAT I ARCHITECT — BENTO SHOWCASE
          =================================================================== -->
-    <section id="impact" class="relative py-24 px-6 border-t border-slate-800/70">
-      <div class="max-w-6xl mx-auto">
-        <div class="text-center max-w-2xl mx-auto mb-14 reveal-up">
-          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-500/10 border border-indigo-500/30 text-indigo-300 font-mono text-xs mb-4">
-            <i class="fa-solid fa-compass-drafting"></i>
-            <span>// ENGINEERING FOCUS</span>
-          </div>
-          <h2 class="font-display text-3xl sm:text-4xl font-bold mb-3">
-            What I <span class="text-gradient">Architect &amp; Deliver</span>
-          </h2>
-          <p class="text-slate-400 text-sm sm:text-base">
-            Core engineering pillars where I drive architectural clarity, reliability, and developer velocity.
-          </p>
-        </div>
+        <section id="impact" class="relative py-24 px-6 border-t border-slate-800/70">
+            <div class="max-w-6xl mx-auto">
+                <div class="text-center max-w-2xl mx-auto mb-14 reveal-up">
+                    <div
+                        class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-500/10 border border-indigo-500/30 text-indigo-300 font-mono text-xs mb-4">
+                        <i class="fa-solid fa-compass-drafting"></i>
+                        <span>// ENGINEERING FOCUS</span>
+                    </div>
+                    <h2 class="font-display text-3xl sm:text-4xl font-bold mb-3">
+                        What I <span class="text-gradient">Architect &amp; Deliver</span>
+                    </h2>
+                    <p class="text-slate-400 text-sm sm:text-base">
+                        Core engineering pillars where I drive architectural clarity, reliability, and developer
+                        velocity.
+                    </p>
+                </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          <!-- Card 1 -->
-          <div class="glass-card rounded-2xl p-6 bento-card">
-            <div class="w-11 h-11 rounded-xl bg-cyan-500/15 border border-cyan-400/30 flex items-center justify-center text-cyan-400 mb-4">
-              <i class="fa-solid fa-arrows-rotate text-lg"></i>
-            </div>
-            <h3 class="font-display text-lg font-bold text-white mb-2">Zero-Downtime Modernizations</h3>
-            <p class="text-sm text-slate-400 leading-relaxed mb-4">
-              Led two consecutive full-lifecycle migrations of Western Digital's core Orchestrator microservice platform (<span class="text-slate-200">.NET 6 → .NET 8 → .NET 10</span>), resolving breaking changes while sustaining 99.9%+ availability.
-            </p>
-            <div class="flex flex-wrap gap-1.5 font-mono text-[11px] text-cyan-300">
-              <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-cyan-500/10"><i class="devicon-dotnetcore-plain"></i>.NET 10</span>
-              <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-cyan-500/10"><i class="devicon-csharp-plain"></i>C#</span>
-              <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-cyan-500/10"><i class="fa-solid fa-shield-halved"></i>Zero-Downtime</span>
-            </div>
-          </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <!-- Card 1 -->
+                    <div class="glass-card rounded-2xl p-6 bento-card">
+                        <div
+                            class="w-11 h-11 rounded-xl bg-cyan-500/15 border border-cyan-400/30 flex items-center justify-center text-cyan-400 mb-4">
+                            <i class="fa-solid fa-arrows-rotate text-lg"></i>
+                        </div>
+                        <h3 class="font-display text-lg font-bold text-white mb-2">Zero-Downtime Modernizations</h3>
+                        <p class="text-sm text-slate-400 leading-relaxed mb-4">
+                            Led two consecutive full-lifecycle migrations of Western Digital's core Orchestrator
+                            microservice platform (<span class="text-slate-200">.NET 6 → .NET 8 → .NET 10</span>),
+                            resolving breaking changes while sustaining 99.9%+ availability.
+                        </p>
+                        <div class="flex flex-wrap gap-1.5 font-mono text-[11px] text-cyan-300">
+                            <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-cyan-500/10"><i
+                                    class="devicon-dotnetcore-plain"></i>.NET 10</span>
+                            <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-cyan-500/10"><i
+                                    class="devicon-csharp-plain"></i>C#</span>
+                            <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-cyan-500/10"><i
+                                    class="fa-solid fa-shield-halved"></i>Zero-Downtime</span>
+                        </div>
+                    </div>
 
-          <!-- Card 2 -->
-          <div class="glass-card rounded-2xl p-6 bento-card">
-            <div class="w-11 h-11 rounded-xl bg-indigo-500/15 border border-indigo-400/30 flex items-center justify-center text-indigo-400 mb-4">
-              <i class="fa-solid fa-diagram-project text-lg"></i>
-            </div>
-            <h3 class="font-display text-lg font-bold text-white mb-2">Event-Driven &amp; CQRS Systems</h3>
-            <p class="text-sm text-slate-400 leading-relaxed mb-4">
-              Designed high-concurrency distributed ecosystems using <span class="text-slate-200">CQRS, Event Sourcing, Pub/Sub, Polyglot Persistence</span>, BFF patterns, and Distributed Caching for real-time scale.
-            </p>
-            <div class="flex flex-wrap gap-1.5 font-mono text-[11px] text-indigo-300">
-              <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-indigo-500/10"><i class="fa-solid fa-code-branch"></i>CQRS</span>
-              <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-indigo-500/10"><i class="fa-solid fa-bolt"></i>Event Sourcing</span>
-              <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-indigo-500/10"><i class="devicon-redis-plain"></i>Redis</span>
-            </div>
-          </div>
+                    <!-- Card 2 -->
+                    <div class="glass-card rounded-2xl p-6 bento-card">
+                        <div
+                            class="w-11 h-11 rounded-xl bg-indigo-500/15 border border-indigo-400/30 flex items-center justify-center text-indigo-400 mb-4">
+                            <i class="fa-solid fa-diagram-project text-lg"></i>
+                        </div>
+                        <h3 class="font-display text-lg font-bold text-white mb-2">Event-Driven &amp; CQRS Systems</h3>
+                        <p class="text-sm text-slate-400 leading-relaxed mb-4">
+                            Designed high-concurrency distributed ecosystems using <span class="text-slate-200">CQRS,
+                                Event Sourcing, Pub/Sub, Polyglot Persistence</span>, BFF patterns, and Distributed
+                            Caching for real-time scale.
+                        </p>
+                        <div class="flex flex-wrap gap-1.5 font-mono text-[11px] text-indigo-300">
+                            <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-indigo-500/10"><i
+                                    class="fa-solid fa-code-branch"></i>CQRS</span>
+                            <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-indigo-500/10"><i
+                                    class="fa-solid fa-bolt"></i>Event Sourcing</span>
+                            <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-indigo-500/10"><i
+                                    class="devicon-redis-plain"></i>Redis</span>
+                        </div>
+                    </div>
 
-          <!-- Card 3 -->
-          <div class="glass-card rounded-2xl p-6 bento-card">
-            <div class="w-11 h-11 rounded-xl bg-emerald-500/15 border border-emerald-400/30 flex items-center justify-center text-emerald-400 mb-4">
-              <i class="fa-solid fa-cubes text-lg"></i>
-            </div>
-            <h3 class="font-display text-lg font-bold text-white mb-2">Kubernetes &amp; CI/CD Pipelines</h3>
-            <p class="text-sm text-slate-400 leading-relaxed mb-4">
-              Orchestrated automated build, test, and gating workflows across <span class="text-slate-200">Jenkins (Groovy &amp; Python), Zuul, Gerrit, Azure DevOps &amp; GitHub Actions</span> running on Kubernetes farms.
-            </p>
-            <div class="flex flex-wrap gap-1.5 font-mono text-[11px] text-emerald-300">
-              <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-emerald-500/10"><i class="devicon-kubernetes-plain"></i>Kubernetes</span>
-              <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-emerald-500/10"><i class="devicon-docker-plain"></i>Docker</span>
-              <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-emerald-500/10"><i class="devicon-jenkins-line"></i>Jenkins/Zuul</span>
-            </div>
-          </div>
+                    <!-- Card 3 -->
+                    <div class="glass-card rounded-2xl p-6 bento-card">
+                        <div
+                            class="w-11 h-11 rounded-xl bg-emerald-500/15 border border-emerald-400/30 flex items-center justify-center text-emerald-400 mb-4">
+                            <i class="fa-solid fa-cubes text-lg"></i>
+                        </div>
+                        <h3 class="font-display text-lg font-bold text-white mb-2">Kubernetes &amp; CI/CD Pipelines</h3>
+                        <p class="text-sm text-slate-400 leading-relaxed mb-4">
+                            Orchestrated automated build, test, and gating workflows across <span
+                                class="text-slate-200">Jenkins (Groovy &amp; Python), Zuul, Gerrit, Azure DevOps &amp;
+                                GitHub Actions</span> running on Kubernetes farms.
+                        </p>
+                        <div class="flex flex-wrap gap-1.5 font-mono text-[11px] text-emerald-300">
+                            <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-emerald-500/10"><i
+                                    class="devicon-kubernetes-plain"></i>Kubernetes</span>
+                            <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-emerald-500/10"><i
+                                    class="devicon-docker-plain"></i>Docker</span>
+                            <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-emerald-500/10"><i
+                                    class="devicon-jenkins-line"></i>Jenkins/Zuul</span>
+                        </div>
+                    </div>
 
-          <!-- Card 4 -->
-          <div class="glass-card rounded-2xl p-6 bento-card">
-            <div class="w-11 h-11 rounded-xl bg-amber-500/15 border border-amber-400/30 flex items-center justify-center text-amber-400 mb-4">
-              <i class="fa-solid fa-wand-magic-sparkles text-lg"></i>
-            </div>
-            <h3 class="font-display text-lg font-bold text-white mb-2">AI-Assisted Engineering</h3>
-            <p class="text-sm text-slate-400 leading-relaxed mb-4">
-              Championed adoption of AI-powered workflows with <span class="text-slate-200">Devin &amp; Windsurf</span>, accelerating refactoring, automated test generation, and developer onboarding across teams.
-            </p>
-            <div class="flex flex-wrap gap-1.5 font-mono text-[11px] text-amber-300">
-              <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-amber-500/10"><i class="fa-solid fa-robot"></i>Devin</span>
-              <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-amber-500/10"><i class="fa-solid fa-wind"></i>Windsurf</span>
-              <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-amber-500/10"><i class="fa-solid fa-brain"></i>Agentic AI</span>
-            </div>
-          </div>
+                    <!-- Card 4 -->
+                    <div class="glass-card rounded-2xl p-6 bento-card">
+                        <div
+                            class="w-11 h-11 rounded-xl bg-amber-500/15 border border-amber-400/30 flex items-center justify-center text-amber-400 mb-4">
+                            <i class="fa-solid fa-wand-magic-sparkles text-lg"></i>
+                        </div>
+                        <h3 class="font-display text-lg font-bold text-white mb-2">AI-Assisted Engineering</h3>
+                        <p class="text-sm text-slate-400 leading-relaxed mb-4">
+                            Championed adoption of AI-powered workflows with <span class="text-slate-200">Devin &amp;
+                                Windsurf</span>, accelerating refactoring, automated test generation, and developer
+                            onboarding across teams.
+                        </p>
+                        <div class="flex flex-wrap gap-1.5 font-mono text-[11px] text-amber-300">
+                            <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-amber-500/10"><i
+                                    class="fa-solid fa-robot"></i>Devin</span>
+                            <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-amber-500/10"><i
+                                    class="fa-solid fa-wind"></i>Windsurf</span>
+                            <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-amber-500/10"><i
+                                    class="fa-solid fa-brain"></i>Agentic AI</span>
+                        </div>
+                    </div>
 
-          <!-- Card 5 -->
-          <div class="glass-card rounded-2xl p-6 bento-card">
-            <div class="w-11 h-11 rounded-xl bg-sky-500/15 border border-sky-400/30 flex items-center justify-center text-sky-400 mb-4">
-              <i class="fa-solid fa-cloud text-lg"></i>
-            </div>
-            <h3 class="font-display text-lg font-bold text-white mb-2">Cloud-Native Azure &amp; AWS</h3>
-            <p class="text-sm text-slate-400 leading-relaxed mb-4">
-              Built secure, horizontally scalable cloud services leveraging <span class="text-slate-200">Azure App Services, Functions, Key Vault, Containers</span>, and AWS EC2/S3/RDS, paired with React SPAs.
-            </p>
-            <div class="flex flex-wrap gap-1.5 font-mono text-[11px] text-sky-300">
-              <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-sky-500/10"><i class="devicon-azure-plain"></i>Azure</span>
-              <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-sky-500/10"><i class="fa-brands fa-aws"></i>AWS</span>
-              <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-sky-500/10"><i class="devicon-react-original"></i>React SPA</span>
-            </div>
-          </div>
+                    <!-- Card 5 -->
+                    <div class="glass-card rounded-2xl p-6 bento-card">
+                        <div
+                            class="w-11 h-11 rounded-xl bg-sky-500/15 border border-sky-400/30 flex items-center justify-center text-sky-400 mb-4">
+                            <i class="fa-solid fa-cloud text-lg"></i>
+                        </div>
+                        <h3 class="font-display text-lg font-bold text-white mb-2">Cloud-Native Azure &amp; AWS</h3>
+                        <p class="text-sm text-slate-400 leading-relaxed mb-4">
+                            Built secure, horizontally scalable cloud services leveraging <span
+                                class="text-slate-200">Azure App Services, Functions, Key Vault, Containers</span>, and
+                            AWS EC2/S3/RDS, paired with React SPAs.
+                        </p>
+                        <div class="flex flex-wrap gap-1.5 font-mono text-[11px] text-sky-300">
+                            <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-sky-500/10"><i
+                                    class="devicon-azure-plain"></i>Azure</span>
+                            <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-sky-500/10"><i
+                                    class="fa-brands fa-aws"></i>AWS</span>
+                            <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-sky-500/10"><i
+                                    class="devicon-react-original"></i>React SPA</span>
+                        </div>
+                    </div>
 
-          <!-- Card 6 -->
-          <div class="glass-card rounded-2xl p-6 bento-card">
-            <div class="w-11 h-11 rounded-xl bg-rose-500/15 border border-rose-400/30 flex items-center justify-center text-rose-400 mb-4">
-              <i class="fa-solid fa-gauge-high text-lg"></i>
+                    <!-- Card 6 -->
+                    <div class="glass-card rounded-2xl p-6 bento-card">
+                        <div
+                            class="w-11 h-11 rounded-xl bg-rose-500/15 border border-rose-400/30 flex items-center justify-center text-rose-400 mb-4">
+                            <i class="fa-solid fa-gauge-high text-lg"></i>
+                        </div>
+                        <h3 class="font-display text-lg font-bold text-white mb-2">Data &amp; Observability</h3>
+                        <p class="text-sm text-slate-400 leading-relaxed mb-4">
+                            Deep SQL Server &amp; PostgreSQL performance tuning, indexing, and polyglot persistence
+                            backed by <span class="text-slate-200">Prometheus, Grafana, Sentry, Hangfire &amp;
+                                NLog</span> for full production visibility.
+                        </p>
+                        <div class="flex flex-wrap gap-1.5 font-mono text-[11px] text-rose-300">
+                            <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-rose-500/10"><i
+                                    class="devicon-postgresql-plain"></i>MSSQL / PgSQL</span>
+                            <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-rose-500/10"><i
+                                    class="devicon-grafana-plain"></i>Grafana</span>
+                            <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-rose-500/10"><i
+                                    class="devicon-sentry-original"></i>Sentry</span>
+                        </div>
+                    </div>
+                </div>
             </div>
-            <h3 class="font-display text-lg font-bold text-white mb-2">Data &amp; Observability</h3>
-            <p class="text-sm text-slate-400 leading-relaxed mb-4">
-              Deep SQL Server &amp; PostgreSQL performance tuning, indexing, and polyglot persistence backed by <span class="text-slate-200">Prometheus, Grafana, Sentry, Hangfire &amp; NLog</span> for full production visibility.
-            </p>
-            <div class="flex flex-wrap gap-1.5 font-mono text-[11px] text-rose-300">
-              <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-rose-500/10"><i class="devicon-postgresql-plain"></i>MSSQL / PgSQL</span>
-              <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-rose-500/10"><i class="devicon-grafana-plain"></i>Grafana</span>
-              <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-rose-500/10"><i class="devicon-sentry-original"></i>Sentry</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
+        </section>
 
-    <!-- ===================================================================
+        <!-- ===================================================================
          EXPERIENCE TIMELINE SECTION
          =================================================================== -->
-    <section id="experience" class="relative py-24 px-6 border-t border-slate-800/70 bg-slate-950/60">
-      <div class="max-w-5xl mx-auto">
-        <div class="text-center max-w-2xl mx-auto mb-16 reveal-up">
-          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cyan-500/10 border border-cyan-500/30 text-cyan-300 font-mono text-xs mb-4">
-            <i class="fa-solid fa-timeline"></i>
-            <span>// CAREER TIMELINE</span>
-          </div>
-          <h2 class="font-display text-3xl sm:text-4xl font-bold mb-3">
-            Engineering <span class="text-gradient">Experience</span>
-          </h2>
-          <p class="text-slate-400 text-sm sm:text-base">
-            9+ years of progressive leadership from full-stack development to Staff Software Engineering.
-          </p>
-        </div>
-
-        <div class="relative pl-12 md:pl-16 space-y-8">
-          <div class="timeline-line" aria-hidden="true"></div>
-
-          <!-- 1. Western Digital -->
-          <article class="relative timeline-item">
-            <div
-              class="timeline-dot absolute -left-12 md:-left-16 top-6 w-10 h-10 md:w-12 md:h-12 rounded-2xl bg-white p-1.5 border-2 border-cyan-400 flex items-center justify-center">
-              <img src="img/wd.png" alt="Western Digital" class="w-full h-full object-contain">
-            </div>
-
-            <div class="glass-card rounded-2xl p-6 sm:p-7 border-cyan-400/30">
-              <div class="flex flex-wrap items-start justify-between gap-4 mb-4">
-                <div>
-                  <div class="flex flex-wrap items-center gap-2.5 mb-1">
-                    <h3 class="font-display text-xl sm:text-2xl font-bold text-white">Western Digital</h3>
-                    <span
-                      class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-emerald-500/15 border border-emerald-400/40 text-emerald-300 text-xs font-medium">
-                      <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
-                      Current
-                    </span>
-                  </div>
-                  <p class="text-cyan-300 font-semibold text-sm sm:text-base flex items-center gap-2">
-                    <i class="fa-solid fa-user-tie text-xs"></i>
-                    <span>Staff Engineer · Bengaluru, India</span>
-                  </p>
+        <section id="experience" class="relative py-24 px-6 border-t border-slate-800/70 bg-slate-950/60">
+            <div class="max-w-5xl mx-auto">
+                <div class="text-center max-w-2xl mx-auto mb-16 reveal-up">
+                    <div
+                        class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cyan-500/10 border border-cyan-500/30 text-cyan-300 font-mono text-xs mb-4">
+                        <i class="fa-solid fa-timeline"></i>
+                        <span>// CAREER TIMELINE</span>
+                    </div>
+                    <h2 class="font-display text-3xl sm:text-4xl font-bold mb-3">
+                        Engineering <span class="text-gradient">Experience</span>
+                    </h2>
+                    <p class="text-slate-400 text-sm sm:text-base">
+                        9+ years of progressive leadership from full-stack development to Staff Software Engineering.
+                    </p>
                 </div>
-                <span class="inline-flex items-center gap-1.5 font-mono text-xs px-3 py-1.5 rounded-lg bg-slate-900/90 border border-slate-700 text-slate-300">
-                  <i class="fa-regular fa-calendar text-cyan-400"></i>
-                  June 2023 – Present
-                </span>
-              </div>
 
-              <p class="text-slate-300 text-sm sm:text-base leading-relaxed mb-4">
-                Leading core Orchestrator microservice platform modernizations, event-driven architecture, Kubernetes CI/CD automation, and AI-assisted engineering adoption.
-              </p>
+                <div class="relative pl-12 md:pl-16 space-y-8">
+                    <div class="timeline-line" aria-hidden="true"></div>
 
-              <ul class="exp-details space-y-2 text-sm text-slate-300 mb-5">
-                <li class="flex gap-2.5"><i class="fa-solid fa-circle-check text-cyan-400 mt-1 text-xs"></i><span>Spearheaded two full-lifecycle architecture migrations (<strong class="text-white">.NET 6 → .NET 8 → .NET 10</strong>) sustaining <strong class="text-emerald-300">99.9%+ high availability</strong>.</span></li>
-                <li class="flex gap-2.5"><i class="fa-solid fa-circle-check text-cyan-400 mt-1 text-xs"></i><span>Architected resilient microservices using <strong class="text-white">CQRS, Event Sourcing, Pub/Sub, Polyglot Persistence</strong>, and Distributed Caching.</span></li>
-                <li class="flex gap-2.5"><i class="fa-solid fa-circle-check text-cyan-400 mt-1 text-xs"></i><span>Orchestrated automated CI/CD across <strong class="text-white">Jenkins (Groovy &amp; Python), Zuul, Gerrit</strong> on a <strong class="text-white">Kubernetes (K8s)</strong> farm.</span></li>
-                <li class="flex gap-2.5"><i class="fa-solid fa-circle-check text-cyan-400 mt-1 text-xs"></i><span>Championed AI-powered workflows with <strong class="text-white">Devin &amp; Windsurf</strong> and mentored engineers in Docker, SOLID, and BFF patterns.</span></li>
-              </ul>
+                    <!-- 1. Western Digital -->
+                    <article class="relative timeline-item">
+                        <div
+                            class="timeline-dot absolute -left-12 md:-left-16 top-6 w-10 h-10 md:w-12 md:h-12 rounded-2xl bg-white p-1.5 border-2 border-cyan-400 flex items-center justify-center">
+                            <img src="img/wd.png" alt="Western Digital" class="w-full h-full object-contain">
+                        </div>
 
-              <div class="flex flex-wrap gap-1.5 font-mono text-[11px]">
-                <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-slate-900/90 border border-slate-700/80 text-cyan-300"><i class="devicon-dotnetcore-plain"></i>.NET 8 / 10</span>
-                <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-slate-900/90 border border-slate-700/80 text-indigo-300"><i class="fa-solid fa-diagram-project"></i>CQRS &amp; Event Sourcing</span>
-                <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-slate-900/90 border border-slate-700/80 text-emerald-300"><i class="devicon-kubernetes-plain"></i>Kubernetes &amp; Docker</span>
-                <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-slate-900/90 border border-slate-700/80 text-amber-300"><i class="devicon-jenkins-line"></i>Jenkins · Zuul · Gerrit</span>
-                <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-slate-900/90 border border-slate-700/80 text-pink-300"><i class="fa-solid fa-robot"></i>Devin &amp; Windsurf</span>
-              </div>
-            </div>
-          </article>
+                        <div class="glass-card rounded-2xl p-6 sm:p-7 border-cyan-400/30">
+                            <div class="flex flex-wrap items-start justify-between gap-4 mb-4">
+                                <div>
+                                    <div class="flex flex-wrap items-center gap-2.5 mb-1">
+                                        <h3 class="font-display text-xl sm:text-2xl font-bold text-white">Western
+                                            Digital</h3>
+                                        <span
+                                            class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-emerald-500/15 border border-emerald-400/40 text-emerald-300 text-xs font-medium">
+                                            <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+                                            Current
+                                        </span>
+                                    </div>
+                                    <p class="text-cyan-300 font-semibold text-sm sm:text-base flex items-center gap-2">
+                                        <i class="fa-solid fa-user-tie text-xs"></i>
+                                        <span>Staff Engineer · Bengaluru, India</span>
+                                    </p>
+                                </div>
+                                <span
+                                    class="inline-flex items-center gap-1.5 font-mono text-xs px-3 py-1.5 rounded-lg bg-slate-900/90 border border-slate-700 text-slate-300">
+                                    <i class="fa-regular fa-calendar text-cyan-400"></i>
+                                    June 2023 – Present
+                                </span>
+                            </div>
 
-          <!-- 2. Mphasis -->
-          <article class="relative timeline-item">
-            <div
-              class="timeline-dot absolute -left-12 md:-left-16 top-6 w-10 h-10 md:w-12 md:h-12 rounded-2xl bg-white p-1.5 border-2 border-indigo-400 flex items-center justify-center">
-              <img src="img/MPHASIS.png" alt="Mphasis" class="w-full h-full object-contain">
-            </div>
+                            <p class="text-slate-300 text-sm sm:text-base leading-relaxed mb-4">
+                                Leading core Orchestrator microservice platform modernizations, event-driven
+                                architecture, Kubernetes CI/CD automation, and AI-assisted engineering adoption.
+                            </p>
 
-            <div class="glass-card rounded-2xl p-6 sm:p-7">
-              <div class="flex flex-wrap items-start justify-between gap-4 mb-4">
-                <div>
-                  <h3 class="font-display text-xl sm:text-2xl font-bold text-white mb-1">Mphasis</h3>
-                  <p class="text-indigo-300 font-semibold text-sm sm:text-base flex items-center gap-2">
-                    <i class="fa-solid fa-laptop-code text-xs"></i>
-                    <span>Software Engineer 3 · Bengaluru, India</span>
-                  </p>
+                            <ul class="exp-details space-y-2 text-sm text-slate-300 mb-5">
+                                <li class="flex gap-2.5"><i
+                                        class="fa-solid fa-circle-check text-cyan-400 mt-1 text-xs"></i><span>Spearheaded
+                                        two full-lifecycle architecture migrations (<strong class="text-white">.NET 6 →
+                                            .NET 8 → .NET 10</strong>) sustaining <strong
+                                            class="text-emerald-300">99.9%+ high availability</strong>.</span></li>
+                                <li class="flex gap-2.5"><i
+                                        class="fa-solid fa-circle-check text-cyan-400 mt-1 text-xs"></i><span>Architected
+                                        resilient microservices using <strong class="text-white">CQRS, Event Sourcing,
+                                            Pub/Sub, Polyglot Persistence</strong>, and Distributed Caching.</span></li>
+                                <li class="flex gap-2.5"><i
+                                        class="fa-solid fa-circle-check text-cyan-400 mt-1 text-xs"></i><span>Orchestrated
+                                        automated CI/CD across <strong class="text-white">Jenkins (Groovy &amp; Python),
+                                            Zuul, Gerrit</strong> on a <strong class="text-white">Kubernetes
+                                            (K8s)</strong> farm.</span></li>
+                                <li class="flex gap-2.5"><i
+                                        class="fa-solid fa-circle-check text-cyan-400 mt-1 text-xs"></i><span>Championed
+                                        AI-powered workflows with <strong class="text-white">Devin &amp;
+                                            Windsurf</strong> and mentored engineers in Docker, SOLID, and BFF
+                                        patterns.</span></li>
+                            </ul>
+
+                            <div class="flex flex-wrap gap-1.5 font-mono text-[11px]">
+                                <span
+                                    class="inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-slate-900/90 border border-slate-700/80 text-cyan-300"><i
+                                        class="devicon-dotnetcore-plain"></i>.NET 8 / 10</span>
+                                <span
+                                    class="inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-slate-900/90 border border-slate-700/80 text-indigo-300"><i
+                                        class="fa-solid fa-diagram-project"></i>CQRS &amp; Event Sourcing</span>
+                                <span
+                                    class="inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-slate-900/90 border border-slate-700/80 text-emerald-300"><i
+                                        class="devicon-kubernetes-plain"></i>Kubernetes &amp; Docker</span>
+                                <span
+                                    class="inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-slate-900/90 border border-slate-700/80 text-amber-300"><i
+                                        class="devicon-jenkins-line"></i>Jenkins · Zuul · Gerrit</span>
+                                <span
+                                    class="inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-slate-900/90 border border-slate-700/80 text-pink-300"><i
+                                        class="fa-solid fa-robot"></i>Devin &amp; Windsurf</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 2. Mphasis -->
+                    <article class="relative timeline-item">
+                        <div
+                            class="timeline-dot absolute -left-12 md:-left-16 top-6 w-10 h-10 md:w-12 md:h-12 rounded-2xl bg-white p-1.5 border-2 border-indigo-400 flex items-center justify-center">
+                            <img src="img/MPHASIS.png" alt="Mphasis" class="w-full h-full object-contain">
+                        </div>
+
+                        <div class="glass-card rounded-2xl p-6 sm:p-7">
+                            <div class="flex flex-wrap items-start justify-between gap-4 mb-4">
+                                <div>
+                                    <h3 class="font-display text-xl sm:text-2xl font-bold text-white mb-1">Mphasis</h3>
+                                    <p
+                                        class="text-indigo-300 font-semibold text-sm sm:text-base flex items-center gap-2">
+                                        <i class="fa-solid fa-laptop-code text-xs"></i>
+                                        <span>Software Engineer 3 · Bengaluru, India</span>
+                                    </p>
+                                </div>
+                                <span
+                                    class="inline-flex items-center gap-1.5 font-mono text-xs px-3 py-1.5 rounded-lg bg-slate-900/90 border border-slate-700 text-slate-300">
+                                    <i class="fa-regular fa-calendar text-indigo-400"></i>
+                                    July 2021 – June 2023
+                                </span>
+                            </div>
+
+                            <ul class="space-y-2 text-sm text-slate-300 mb-5">
+                                <li class="flex gap-2.5"><i
+                                        class="fa-solid fa-circle-check text-indigo-400 mt-1 text-xs"></i><span>Engineered
+                                        cloud-native backend services on <strong class="text-white">Microsoft
+                                            Azure</strong>, boosting security, fault tolerance, and horizontal
+                                        scalability.</span></li>
+                                <li class="flex gap-2.5"><i
+                                        class="fa-solid fa-circle-check text-indigo-400 mt-1 text-xs"></i><span>Revamped
+                                        legacy web interfaces into responsive Single Page Applications (SPA) with
+                                        <strong class="text-white">.NET Core &amp; React</strong>.</span></li>
+                                <li class="flex gap-2.5"><i
+                                        class="fa-solid fa-circle-check text-indigo-400 mt-1 text-xs"></i><span>Executed
+                                        end-to-end server and version control migrations into <strong
+                                            class="text-white">Azure DevOps</strong>, standardizing CI/CD
+                                        pipelines.</span></li>
+                            </ul>
+
+                            <div class="flex flex-wrap gap-1.5 font-mono text-[11px]">
+                                <span
+                                    class="inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-slate-900/90 border border-slate-700/80 text-sky-300"><i
+                                        class="devicon-azure-plain"></i>Microsoft Azure</span>
+                                <span
+                                    class="inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-slate-900/90 border border-slate-700/80 text-cyan-300"><i
+                                        class="devicon-dotnetcore-plain"></i>.NET Core</span>
+                                <span
+                                    class="inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-slate-900/90 border border-slate-700/80 text-indigo-300"><i
+                                        class="devicon-react-original"></i>React SPA</span>
+                                <span
+                                    class="inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-slate-900/90 border border-slate-700/80 text-emerald-300"><i
+                                        class="fa-solid fa-infinity"></i>Azure DevOps</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 3. Aurigo Software Technologies -->
+                    <article class="relative timeline-item">
+                        <div
+                            class="timeline-dot absolute -left-12 md:-left-16 top-6 w-10 h-10 md:w-12 md:h-12 rounded-2xl bg-white p-1.5 border-2 border-slate-500 flex items-center justify-center">
+                            <img src="img/aurigo.png" alt="Aurigo Software Technologies"
+                                class="w-full h-full object-contain">
+                        </div>
+
+                        <div class="glass-card rounded-2xl p-6 sm:p-7">
+                            <div class="flex flex-wrap items-start justify-between gap-4 mb-4">
+                                <div>
+                                    <h3 class="font-display text-xl sm:text-2xl font-bold text-white mb-1">Aurigo
+                                        Software Technologies</h3>
+                                    <p
+                                        class="text-slate-300 font-semibold text-sm sm:text-base flex items-center gap-2">
+                                        <i class="fa-solid fa-layer-group text-xs text-slate-400"></i>
+                                        <span>Member Technical Staff (Full Stack) · Bengaluru, India</span>
+                                    </p>
+                                </div>
+                                <span
+                                    class="inline-flex items-center gap-1.5 font-mono text-xs px-3 py-1.5 rounded-lg bg-slate-900/90 border border-slate-700 text-slate-300">
+                                    <i class="fa-regular fa-calendar text-slate-400"></i>
+                                    June 2020 – July 2021
+                                </span>
+                            </div>
+
+                            <ul class="space-y-2 text-sm text-slate-300 mb-5">
+                                <li class="flex gap-2.5"><i
+                                        class="fa-solid fa-circle-check text-slate-400 mt-1 text-xs"></i><span>Delivered
+                                        enterprise SaaS features and reusable shared libraries in <strong
+                                            class="text-white">C# &amp; .NET</strong>, reducing critical production
+                                        defects.</span></li>
+                                <li class="flex gap-2.5"><i
+                                        class="fa-solid fa-circle-check text-slate-400 mt-1 text-xs"></i><span>Optimized
+                                        core application workflows and database queries for enterprise infrastructure
+                                        clients.</span></li>
+                                <li class="flex gap-2.5"><i
+                                        class="fa-solid fa-circle-check text-slate-400 mt-1 text-xs"></i><span>Proactively
+                                        resolved architectural bottlenecks during sprint planning, ensuring <strong
+                                            class="text-emerald-300">100% on-time delivery</strong>.</span></li>
+                            </ul>
+
+                            <div class="flex flex-wrap gap-1.5 font-mono text-[11px]">
+                                <span
+                                    class="inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-slate-900/90 border border-slate-700/80 text-cyan-300"><i
+                                        class="devicon-csharp-plain"></i>C# &amp; .NET</span>
+                                <span
+                                    class="inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-slate-900/90 border border-slate-700/80 text-indigo-300"><i
+                                        class="fa-solid fa-building"></i>Enterprise SaaS</span>
+                                <span
+                                    class="inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-slate-900/90 border border-slate-700/80 text-amber-300"><i
+                                        class="fa-solid fa-database"></i>SQL Optimization</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 4. Pexitics -->
+                    <article class="relative timeline-item">
+                        <div
+                            class="timeline-dot absolute -left-12 md:-left-16 top-6 w-10 h-10 md:w-12 md:h-12 rounded-2xl bg-white p-1.5 border-2 border-slate-500 flex items-center justify-center">
+                            <img src="img/pexitics.png" alt="Pexitics" class="w-full h-full object-contain">
+                        </div>
+
+                        <div class="glass-card rounded-2xl p-6 sm:p-7">
+                            <div class="flex flex-wrap items-start justify-between gap-4 mb-4">
+                                <div>
+                                    <h3 class="font-display text-xl sm:text-2xl font-bold text-white mb-1">Pexitics</h3>
+                                    <p
+                                        class="text-slate-300 font-semibold text-sm sm:text-base flex items-center gap-2">
+                                        <i class="fa-solid fa-code text-xs text-slate-400"></i>
+                                        <span>Software Engineer · Bengaluru, India</span>
+                                    </p>
+                                </div>
+                                <span
+                                    class="inline-flex items-center gap-1.5 font-mono text-xs px-3 py-1.5 rounded-lg bg-slate-900/90 border border-slate-700 text-slate-300">
+                                    <i class="fa-regular fa-calendar text-slate-400"></i>
+                                    October 2017 – June 2020
+                                </span>
+                            </div>
+
+                            <ul class="space-y-2 text-sm text-slate-300 mb-5">
+                                <li class="flex gap-2.5"><i
+                                        class="fa-solid fa-circle-check text-slate-400 mt-1 text-xs"></i><span>Pioneered
+                                        core backend modules and HR analytics capabilities using <strong
+                                            class="text-white">ASP.NET, C#, and Microsoft SQL Server</strong>.</span>
+                                </li>
+                                <li class="flex gap-2.5"><i
+                                        class="fa-solid fa-circle-check text-slate-400 mt-1 text-xs"></i><span>Optimized
+                                        relational schemas, stored procedures, and indexing strategies to boost query
+                                        speed and data integrity.</span></li>
+                                <li class="flex gap-2.5"><i
+                                        class="fa-solid fa-circle-check text-slate-400 mt-1 text-xs"></i><span>Accelerated
+                                        product stability by resolving high-priority performance bottlenecks with
+                                        support and management.</span></li>
+                            </ul>
+
+                            <div class="flex flex-wrap gap-1.5 font-mono text-[11px]">
+                                <span
+                                    class="inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-slate-900/90 border border-slate-700/80 text-cyan-300"><i
+                                        class="devicon-dot-net-plain"></i>ASP.NET &amp; C#</span>
+                                <span
+                                    class="inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-slate-900/90 border border-slate-700/80 text-amber-300"><i
+                                        class="devicon-microsoftsqlserver-plain"></i>MS SQL Server</span>
+                                <span
+                                    class="inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-slate-900/90 border border-slate-700/80 text-slate-300"><i
+                                        class="fa-solid fa-chart-bar"></i>SSRS &amp; Indexing</span>
+                            </div>
+                        </div>
+                    </article>
                 </div>
-                <span class="inline-flex items-center gap-1.5 font-mono text-xs px-3 py-1.5 rounded-lg bg-slate-900/90 border border-slate-700 text-slate-300">
-                  <i class="fa-regular fa-calendar text-indigo-400"></i>
-                  July 2021 – June 2023
-                </span>
-              </div>
-
-              <ul class="space-y-2 text-sm text-slate-300 mb-5">
-                <li class="flex gap-2.5"><i class="fa-solid fa-circle-check text-indigo-400 mt-1 text-xs"></i><span>Engineered cloud-native backend services on <strong class="text-white">Microsoft Azure</strong>, boosting security, fault tolerance, and horizontal scalability.</span></li>
-                <li class="flex gap-2.5"><i class="fa-solid fa-circle-check text-indigo-400 mt-1 text-xs"></i><span>Revamped legacy web interfaces into responsive Single Page Applications (SPA) with <strong class="text-white">.NET Core &amp; React</strong>.</span></li>
-                <li class="flex gap-2.5"><i class="fa-solid fa-circle-check text-indigo-400 mt-1 text-xs"></i><span>Executed end-to-end server and version control migrations into <strong class="text-white">Azure DevOps</strong>, standardizing CI/CD pipelines.</span></li>
-              </ul>
-
-              <div class="flex flex-wrap gap-1.5 font-mono text-[11px]">
-                <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-slate-900/90 border border-slate-700/80 text-sky-300"><i class="devicon-azure-plain"></i>Microsoft Azure</span>
-                <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-slate-900/90 border border-slate-700/80 text-cyan-300"><i class="devicon-dotnetcore-plain"></i>.NET Core</span>
-                <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-slate-900/90 border border-slate-700/80 text-indigo-300"><i class="devicon-react-original"></i>React SPA</span>
-                <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-slate-900/90 border border-slate-700/80 text-emerald-300"><i class="fa-solid fa-infinity"></i>Azure DevOps</span>
-              </div>
             </div>
-          </article>
+        </section>
 
-          <!-- 3. Aurigo Software Technologies -->
-          <article class="relative timeline-item">
-            <div
-              class="timeline-dot absolute -left-12 md:-left-16 top-6 w-10 h-10 md:w-12 md:h-12 rounded-2xl bg-white p-1.5 border-2 border-slate-500 flex items-center justify-center">
-              <img src="img/aurigo.png" alt="Aurigo Software Technologies" class="w-full h-full object-contain">
-            </div>
-
-            <div class="glass-card rounded-2xl p-6 sm:p-7">
-              <div class="flex flex-wrap items-start justify-between gap-4 mb-4">
-                <div>
-                  <h3 class="font-display text-xl sm:text-2xl font-bold text-white mb-1">Aurigo Software Technologies</h3>
-                  <p class="text-slate-300 font-semibold text-sm sm:text-base flex items-center gap-2">
-                    <i class="fa-solid fa-layer-group text-xs text-slate-400"></i>
-                    <span>Member Technical Staff (Full Stack) · Bengaluru, India</span>
-                  </p>
-                </div>
-                <span class="inline-flex items-center gap-1.5 font-mono text-xs px-3 py-1.5 rounded-lg bg-slate-900/90 border border-slate-700 text-slate-300">
-                  <i class="fa-regular fa-calendar text-slate-400"></i>
-                  June 2020 – July 2021
-                </span>
-              </div>
-
-              <ul class="space-y-2 text-sm text-slate-300 mb-5">
-                <li class="flex gap-2.5"><i class="fa-solid fa-circle-check text-slate-400 mt-1 text-xs"></i><span>Delivered enterprise SaaS features and reusable shared libraries in <strong class="text-white">C# &amp; .NET</strong>, reducing critical production defects.</span></li>
-                <li class="flex gap-2.5"><i class="fa-solid fa-circle-check text-slate-400 mt-1 text-xs"></i><span>Optimized core application workflows and database queries for enterprise infrastructure clients.</span></li>
-                <li class="flex gap-2.5"><i class="fa-solid fa-circle-check text-slate-400 mt-1 text-xs"></i><span>Proactively resolved architectural bottlenecks during sprint planning, ensuring <strong class="text-emerald-300">100% on-time delivery</strong>.</span></li>
-              </ul>
-
-              <div class="flex flex-wrap gap-1.5 font-mono text-[11px]">
-                <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-slate-900/90 border border-slate-700/80 text-cyan-300"><i class="devicon-csharp-plain"></i>C# &amp; .NET</span>
-                <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-slate-900/90 border border-slate-700/80 text-indigo-300"><i class="fa-solid fa-building"></i>Enterprise SaaS</span>
-                <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-slate-900/90 border border-slate-700/80 text-amber-300"><i class="fa-solid fa-database"></i>SQL Optimization</span>
-              </div>
-            </div>
-          </article>
-
-          <!-- 4. Pexitics -->
-          <article class="relative timeline-item">
-            <div
-              class="timeline-dot absolute -left-12 md:-left-16 top-6 w-10 h-10 md:w-12 md:h-12 rounded-2xl bg-white p-1.5 border-2 border-slate-500 flex items-center justify-center">
-              <img src="img/pexitics.png" alt="Pexitics" class="w-full h-full object-contain">
-            </div>
-
-            <div class="glass-card rounded-2xl p-6 sm:p-7">
-              <div class="flex flex-wrap items-start justify-between gap-4 mb-4">
-                <div>
-                  <h3 class="font-display text-xl sm:text-2xl font-bold text-white mb-1">Pexitics</h3>
-                  <p class="text-slate-300 font-semibold text-sm sm:text-base flex items-center gap-2">
-                    <i class="fa-solid fa-code text-xs text-slate-400"></i>
-                    <span>Software Engineer · Bengaluru, India</span>
-                  </p>
-                </div>
-                <span class="inline-flex items-center gap-1.5 font-mono text-xs px-3 py-1.5 rounded-lg bg-slate-900/90 border border-slate-700 text-slate-300">
-                  <i class="fa-regular fa-calendar text-slate-400"></i>
-                  October 2017 – June 2020
-                </span>
-              </div>
-
-              <ul class="space-y-2 text-sm text-slate-300 mb-5">
-                <li class="flex gap-2.5"><i class="fa-solid fa-circle-check text-slate-400 mt-1 text-xs"></i><span>Pioneered core backend modules and HR analytics capabilities using <strong class="text-white">ASP.NET, C#, and Microsoft SQL Server</strong>.</span></li>
-                <li class="flex gap-2.5"><i class="fa-solid fa-circle-check text-slate-400 mt-1 text-xs"></i><span>Optimized relational schemas, stored procedures, and indexing strategies to boost query speed and data integrity.</span></li>
-                <li class="flex gap-2.5"><i class="fa-solid fa-circle-check text-slate-400 mt-1 text-xs"></i><span>Accelerated product stability by resolving high-priority performance bottlenecks with support and management.</span></li>
-              </ul>
-
-              <div class="flex flex-wrap gap-1.5 font-mono text-[11px]">
-                <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-slate-900/90 border border-slate-700/80 text-cyan-300"><i class="devicon-dot-net-plain"></i>ASP.NET &amp; C#</span>
-                <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-slate-900/90 border border-slate-700/80 text-amber-300"><i class="devicon-microsoftsqlserver-plain"></i>MS SQL Server</span>
-                <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-slate-900/90 border border-slate-700/80 text-slate-300"><i class="fa-solid fa-chart-bar"></i>SSRS &amp; Indexing</span>
-              </div>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===================================================================
+        <!-- ===================================================================
          TECH RADAR & INTERACTIVE SKILLS MATRIX
          =================================================================== -->
-    <section id="skill" class="relative py-24 px-6 border-t border-slate-800/70">
-      <div class="max-w-6xl mx-auto">
-        <div class="text-center max-w-2xl mx-auto mb-10 reveal-up">
-          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-300 font-mono text-xs mb-4">
-            <i class="fa-solid fa-microchip"></i>
-            <span>// TECH RADAR</span>
-          </div>
-          <h2 class="font-display text-3xl sm:text-4xl font-bold mb-3">
-            Skills &amp; <span class="text-gradient">Ecosystem</span>
-          </h2>
-          <p class="text-slate-400 text-sm sm:text-base">
-            Filter by domain or search across languages, distributed architecture, cloud, DevOps, data, and AI tooling.
-          </p>
-        </div>
+        <section id="skill" class="relative py-24 px-6 border-t border-slate-800/70">
+            <div class="max-w-6xl mx-auto">
+                <div class="text-center max-w-2xl mx-auto mb-10 reveal-up">
+                    <div
+                        class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-300 font-mono text-xs mb-4">
+                        <i class="fa-solid fa-microchip"></i>
+                        <span>// TECH RADAR</span>
+                    </div>
+                    <h2 class="font-display text-3xl sm:text-4xl font-bold mb-3">
+                        Skills &amp; <span class="text-gradient">Ecosystem</span>
+                    </h2>
+                    <p class="text-slate-400 text-sm sm:text-base">
+                        Filter by domain or search across languages, distributed architecture, cloud, DevOps, data, and
+                        AI tooling.
+                    </p>
+                </div>
 
-        <!-- Filter Bar & Search -->
-        <div class="flex flex-col md:flex-row items-center justify-between gap-4 mb-10 reveal-up">
-          <div id="skill-filters" class="flex flex-wrap items-center justify-center gap-2">
-            <button type="button" data-filter="all"
-              class="filter-tab active inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl border border-slate-700/80 text-xs sm:text-sm font-medium text-slate-300">
-              <i class="fa-solid fa-border-all text-cyan-400"></i>All
-            </button>
-            <button type="button" data-filter="backend"
-              class="filter-tab inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl border border-slate-700/80 text-xs sm:text-sm font-medium text-slate-300">
-              <i class="fa-solid fa-server text-cyan-400"></i>Backend &amp; .NET
-            </button>
-            <button type="button" data-filter="architecture"
-              class="filter-tab inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl border border-slate-700/80 text-xs sm:text-sm font-medium text-slate-300">
-              <i class="fa-solid fa-sitemap text-indigo-400"></i>Architecture &amp; APIs
-            </button>
-            <button type="button" data-filter="cloud"
-              class="filter-tab inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl border border-slate-700/80 text-xs sm:text-sm font-medium text-slate-300">
-              <i class="fa-solid fa-cloud text-emerald-400"></i>Cloud &amp; DevOps
-            </button>
-            <button type="button" data-filter="data"
-              class="filter-tab inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl border border-slate-700/80 text-xs sm:text-sm font-medium text-slate-300">
-              <i class="fa-solid fa-database text-rose-400"></i>Data &amp; Observability
-            </button>
-            <button type="button" data-filter="frontend"
-              class="filter-tab inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl border border-slate-700/80 text-xs sm:text-sm font-medium text-slate-300">
-              <i class="fa-solid fa-palette text-sky-400"></i>Frontend
-            </button>
-            <button type="button" data-filter="ai"
-              class="filter-tab inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl border border-slate-700/80 text-xs sm:text-sm font-medium text-slate-300">
-              <i class="fa-solid fa-robot text-amber-400"></i>AI &amp; Process
-            </button>
-          </div>
+                <!-- Filter Bar & Search -->
+                <div class="flex flex-col md:flex-row items-center justify-between gap-4 mb-10 reveal-up">
+                    <div id="skill-filters" class="flex flex-wrap items-center justify-center gap-2">
+                        <button type="button" data-filter="all"
+                            class="filter-tab active inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl border border-slate-700/80 text-xs sm:text-sm font-medium text-slate-300">
+                            <i class="fa-solid fa-border-all text-cyan-400"></i>All
+                        </button>
+                        <button type="button" data-filter="backend"
+                            class="filter-tab inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl border border-slate-700/80 text-xs sm:text-sm font-medium text-slate-300">
+                            <i class="fa-solid fa-server text-cyan-400"></i>Backend &amp; .NET
+                        </button>
+                        <button type="button" data-filter="architecture"
+                            class="filter-tab inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl border border-slate-700/80 text-xs sm:text-sm font-medium text-slate-300">
+                            <i class="fa-solid fa-sitemap text-indigo-400"></i>Architecture &amp; APIs
+                        </button>
+                        <button type="button" data-filter="cloud"
+                            class="filter-tab inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl border border-slate-700/80 text-xs sm:text-sm font-medium text-slate-300">
+                            <i class="fa-solid fa-cloud text-emerald-400"></i>Cloud &amp; DevOps
+                        </button>
+                        <button type="button" data-filter="data"
+                            class="filter-tab inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl border border-slate-700/80 text-xs sm:text-sm font-medium text-slate-300">
+                            <i class="fa-solid fa-database text-rose-400"></i>Data &amp; Observability
+                        </button>
+                        <button type="button" data-filter="frontend"
+                            class="filter-tab inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl border border-slate-700/80 text-xs sm:text-sm font-medium text-slate-300">
+                            <i class="fa-solid fa-palette text-sky-400"></i>Frontend
+                        </button>
+                        <button type="button" data-filter="ai"
+                            class="filter-tab inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl border border-slate-700/80 text-xs sm:text-sm font-medium text-slate-300">
+                            <i class="fa-solid fa-robot text-amber-400"></i>AI &amp; Process
+                        </button>
+                    </div>
 
-          <div class="relative w-full md:w-64">
-            <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400 text-xs"></i>
-            <input id="skill-search" type="text" placeholder="Search skills (e.g. CQRS, K8s)..."
-              class="w-full pl-9 pr-3 py-2 rounded-xl bg-slate-900/90 border border-slate-700/80 focus:border-cyan-400 focus:outline-none text-xs sm:text-sm text-slate-200 placeholder:text-slate-500">
-          </div>
-        </div>
+                    <div class="relative w-full md:w-64">
+                        <i
+                            class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400 text-xs"></i>
+                        <input id="skill-search" type="text" placeholder="Search skills (e.g. CQRS, K8s)..."
+                            class="w-full pl-9 pr-3 py-2 rounded-xl bg-slate-900/90 border border-slate-700/80 focus:border-cyan-400 focus:outline-none text-xs sm:text-sm text-slate-200 placeholder:text-slate-500">
+                    </div>
+                </div>
 
-        <!-- Skill Category Cards -->
-        <div id="skills-grid" class="grid grid-cols-1 md:grid-cols-2 gap-6">
-          <!-- 1. Backend & Languages -->
-          <div class="glass-card rounded-2xl p-6 skill-group" data-category="backend">
-            <div class="flex items-center justify-between mb-4 pb-3 border-b border-slate-800">
-              <div class="flex items-center gap-3">
-                <i class="devicon-dotnetcore-plain colored text-2xl"></i>
-                <h3 class="font-display text-lg font-bold text-white">Languages &amp; Backend Frameworks</h3>
-              </div>
-              <span class="inline-flex items-center gap-1 font-mono text-[11px] text-cyan-400"><i class="fa-solid fa-bolt"></i>Core</span>
-            </div>
-            <div class="flex flex-wrap gap-2">
-              <span class="skill-pill"><i class="devicon-csharp-plain colored"></i>C#</span>
-              <span class="skill-pill highlight-new"><i class="devicon-dotnetcore-plain colored"></i>.NET 10 / .NET 8 / .NET 6</span>
-              <span class="skill-pill"><i class="devicon-dotnetcore-plain text-cyan-400"></i>.NET Core</span>
-              <span class="skill-pill"><i class="devicon-dot-net-plain colored"></i>.NET Framework</span>
-              <span class="skill-pill"><i class="fa-solid fa-plug text-cyan-400"></i>ASP.NET Web API</span>
-              <span class="skill-pill"><i class="fa-solid fa-window-maximize text-indigo-400"></i>ASP.NET MVC</span>
-              <span class="skill-pill"><i class="fa-solid fa-file-code text-slate-400"></i>ASP.NET Web Forms</span>
-              <span class="skill-pill"><i class="fa-solid fa-layer-group text-emerald-400"></i>Entity Framework Core</span>
-              <span class="skill-pill"><i class="fa-solid fa-bolt text-amber-400"></i>Dapper</span>
-              <span class="skill-pill"><i class="fa-solid fa-filter text-sky-400"></i>LINQ &amp; ADO.NET</span>
-              <span class="skill-pill"><i class="fa-solid fa-clock-rotate-left text-rose-400"></i>Hangfire</span>
-              <span class="skill-pill"><i class="fa-solid fa-shuffle text-purple-400"></i>AutoMapper</span>
-              <span class="skill-pill highlight-new"><i class="devicon-python-plain colored"></i>Python</span>
-              <span class="skill-pill highlight-new"><i class="devicon-groovy-plain colored"></i>Groovy</span>
-            </div>
-          </div>
+                <!-- Skill Category Cards -->
+                <div id="skills-grid" class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <!-- 1. Backend & Languages -->
+                    <div class="glass-card rounded-2xl p-6 skill-group" data-category="backend">
+                        <div class="flex items-center justify-between mb-4 pb-3 border-b border-slate-800">
+                            <div class="flex items-center gap-3">
+                                <i class="devicon-dotnetcore-plain colored text-2xl"></i>
+                                <h3 class="font-display text-lg font-bold text-white">Languages &amp; Backend Frameworks
+                                </h3>
+                            </div>
+                            <span class="inline-flex items-center gap-1 font-mono text-[11px] text-cyan-400"><i
+                                    class="fa-solid fa-bolt"></i>Core</span>
+                        </div>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="skill-pill"><i class="devicon-csharp-plain colored"></i>C#</span>
+                            <span class="skill-pill highlight-new"><i class="devicon-dotnetcore-plain colored"></i>.NET
+                                10 / .NET 8 / .NET 6</span>
+                            <span class="skill-pill"><i class="devicon-dotnetcore-plain text-cyan-400"></i>.NET
+                                Core</span>
+                            <span class="skill-pill"><i class="devicon-dot-net-plain colored"></i>.NET Framework</span>
+                            <span class="skill-pill"><i class="fa-solid fa-plug text-cyan-400"></i>ASP.NET Web
+                                API</span>
+                            <span class="skill-pill"><i class="fa-solid fa-window-maximize text-indigo-400"></i>ASP.NET
+                                MVC</span>
+                            <span class="skill-pill"><i class="fa-solid fa-file-code text-slate-400"></i>ASP.NET Web
+                                Forms</span>
+                            <span class="skill-pill"><i class="fa-solid fa-layer-group text-emerald-400"></i>Entity
+                                Framework Core</span>
+                            <span class="skill-pill"><i class="fa-solid fa-bolt text-amber-400"></i>Dapper</span>
+                            <span class="skill-pill"><i class="fa-solid fa-filter text-sky-400"></i>LINQ &amp;
+                                ADO.NET</span>
+                            <span class="skill-pill"><i
+                                    class="fa-solid fa-clock-rotate-left text-rose-400"></i>Hangfire</span>
+                            <span class="skill-pill"><i
+                                    class="fa-solid fa-shuffle text-purple-400"></i>AutoMapper</span>
+                            <span class="skill-pill highlight-new"><i
+                                    class="devicon-python-plain colored"></i>Python</span>
+                            <span class="skill-pill highlight-new"><i
+                                    class="devicon-groovy-plain colored"></i>Groovy</span>
+                        </div>
+                    </div>
 
-          <!-- 2. Architecture & Design -->
-          <div class="glass-card rounded-2xl p-6 skill-group" data-category="architecture">
-            <div class="flex items-center justify-between mb-4 pb-3 border-b border-slate-800">
-              <div class="flex items-center gap-3">
-                <i class="fa-solid fa-sitemap text-indigo-400 text-xl"></i>
-                <h3 class="font-display text-lg font-bold text-white">Architecture, Patterns &amp; APIs</h3>
-              </div>
-              <span class="inline-flex items-center gap-1 font-mono text-[11px] text-indigo-400"><i class="fa-solid fa-compass"></i>Systems</span>
-            </div>
-            <div class="flex flex-wrap gap-2">
-              <span class="skill-pill highlight-new"><i class="fa-solid fa-cubes text-cyan-400"></i>Microservices Architecture</span>
-              <span class="skill-pill highlight-new"><i class="fa-solid fa-bolt text-amber-400"></i>Event-Driven Architecture</span>
-              <span class="skill-pill highlight-new"><i class="fa-solid fa-code-branch text-indigo-400"></i>CQRS</span>
-              <span class="skill-pill highlight-new"><i class="fa-solid fa-clock-rotate-left text-emerald-400"></i>Event Sourcing</span>
-              <span class="skill-pill highlight-new"><i class="fa-solid fa-tower-broadcast text-sky-400"></i>Publish-Subscribe (Pub/Sub)</span>
-              <span class="skill-pill highlight-new"><i class="fa-solid fa-bridge text-purple-400"></i>Backend for Frontend (BFF)</span>
-              <span class="skill-pill highlight-new"><i class="fa-solid fa-network-wired text-cyan-400"></i>API Gateway Routing</span>
-              <span class="skill-pill highlight-new"><i class="fa-solid fa-memory text-rose-400"></i>Distributed Caching</span>
-              <span class="skill-pill"><i class="fa-solid fa-shield-halved text-emerald-400"></i>SOLID Principles</span>
-              <span class="skill-pill"><i class="fa-solid fa-puzzle-piece text-amber-400"></i>Separation of Concerns (SoC)</span>
-              <span class="skill-pill"><i class="fa-solid fa-shapes text-indigo-400"></i>Design Patterns &amp; OOPS</span>
-              <span class="skill-pill"><i class="fa-solid fa-microchip text-cyan-400"></i>Multithreading / TPL</span>
-              <span class="skill-pill"><i class="fa-solid fa-key text-amber-400"></i>REST / Web API &amp; JWT</span>
-            </div>
-          </div>
+                    <!-- 2. Architecture & Design -->
+                    <div class="glass-card rounded-2xl p-6 skill-group" data-category="architecture">
+                        <div class="flex items-center justify-between mb-4 pb-3 border-b border-slate-800">
+                            <div class="flex items-center gap-3">
+                                <i class="fa-solid fa-sitemap text-indigo-400 text-xl"></i>
+                                <h3 class="font-display text-lg font-bold text-white">Architecture, Patterns &amp; APIs
+                                </h3>
+                            </div>
+                            <span class="inline-flex items-center gap-1 font-mono text-[11px] text-indigo-400"><i
+                                    class="fa-solid fa-compass"></i>Systems</span>
+                        </div>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="skill-pill highlight-new"><i
+                                    class="fa-solid fa-cubes text-cyan-400"></i>Microservices Architecture</span>
+                            <span class="skill-pill highlight-new"><i
+                                    class="fa-solid fa-bolt text-amber-400"></i>Event-Driven Architecture</span>
+                            <span class="skill-pill highlight-new"><i
+                                    class="fa-solid fa-code-branch text-indigo-400"></i>CQRS</span>
+                            <span class="skill-pill highlight-new"><i
+                                    class="fa-solid fa-clock-rotate-left text-emerald-400"></i>Event Sourcing</span>
+                            <span class="skill-pill highlight-new"><i
+                                    class="fa-solid fa-tower-broadcast text-sky-400"></i>Publish-Subscribe
+                                (Pub/Sub)</span>
+                            <span class="skill-pill highlight-new"><i
+                                    class="fa-solid fa-bridge text-purple-400"></i>Backend for Frontend (BFF)</span>
+                            <span class="skill-pill highlight-new"><i
+                                    class="fa-solid fa-network-wired text-cyan-400"></i>API Gateway Routing</span>
+                            <span class="skill-pill highlight-new"><i
+                                    class="fa-solid fa-memory text-rose-400"></i>Distributed Caching</span>
+                            <span class="skill-pill"><i class="fa-solid fa-shield-halved text-emerald-400"></i>SOLID
+                                Principles</span>
+                            <span class="skill-pill"><i class="fa-solid fa-puzzle-piece text-amber-400"></i>Separation
+                                of Concerns (SoC)</span>
+                            <span class="skill-pill"><i class="fa-solid fa-shapes text-indigo-400"></i>Design Patterns
+                                &amp; OOPS</span>
+                            <span class="skill-pill"><i class="fa-solid fa-microchip text-cyan-400"></i>Multithreading /
+                                TPL</span>
+                            <span class="skill-pill"><i class="fa-solid fa-key text-amber-400"></i>REST / Web API &amp;
+                                JWT</span>
+                        </div>
+                    </div>
 
-          <!-- 3. Cloud, DevOps & Containers -->
-          <div class="glass-card rounded-2xl p-6 skill-group" data-category="cloud">
-            <div class="flex items-center justify-between mb-4 pb-3 border-b border-slate-800">
-              <div class="flex items-center gap-3">
-                <i class="devicon-kubernetes-plain colored text-2xl"></i>
-                <h3 class="font-display text-lg font-bold text-white">Cloud, Containers &amp; DevOps</h3>
-              </div>
-              <span class="inline-flex items-center gap-1 font-mono text-[11px] text-emerald-400"><i class="fa-solid fa-cloud"></i>Infra</span>
-            </div>
-            <div class="flex flex-wrap gap-2">
-              <span class="skill-pill highlight-new"><i class="devicon-docker-plain colored"></i>Docker &amp; Compose</span>
-              <span class="skill-pill highlight-new"><i class="devicon-kubernetes-plain colored"></i>Kubernetes (K8s)</span>
-              <span class="skill-pill highlight-new"><i class="devicon-jenkins-line text-rose-400"></i>Jenkins</span>
-              <span class="skill-pill highlight-new"><i class="fa-solid fa-shield-cat text-indigo-400"></i>Zuul Gating</span>
-              <span class="skill-pill highlight-new"><i class="fa-solid fa-code-pull-request text-emerald-400"></i>Gerrit Code Review</span>
-              <span class="skill-pill highlight-new"><i class="devicon-githubactions-plain colored"></i>GitHub Actions</span>
-              <span class="skill-pill"><i class="devicon-azure-plain colored"></i>Azure App Services &amp; Functions</span>
-              <span class="skill-pill"><i class="fa-solid fa-vault text-sky-400"></i>Azure Key Vault &amp; VM</span>
-              <span class="skill-pill"><i class="fa-solid fa-box-archive text-cyan-400"></i>Azure Containers / Blobs</span>
-              <span class="skill-pill"><i class="fa-solid fa-infinity text-sky-400"></i>Azure DevOps &amp; CI/CD</span>
-              <span class="skill-pill"><i class="fa-brands fa-aws text-amber-400"></i>AWS EC2 / S3 / RDS</span>
-              <span class="skill-pill"><i class="devicon-git-plain colored"></i>Git / GitHub / Bitbucket / TFS</span>
-              <span class="skill-pill"><i class="fa-solid fa-server text-slate-400"></i>IIS</span>
-            </div>
-          </div>
+                    <!-- 3. Cloud, DevOps & Containers -->
+                    <div class="glass-card rounded-2xl p-6 skill-group" data-category="cloud">
+                        <div class="flex items-center justify-between mb-4 pb-3 border-b border-slate-800">
+                            <div class="flex items-center gap-3">
+                                <i class="devicon-kubernetes-plain colored text-2xl"></i>
+                                <h3 class="font-display text-lg font-bold text-white">Cloud, Containers &amp; DevOps
+                                </h3>
+                            </div>
+                            <span class="inline-flex items-center gap-1 font-mono text-[11px] text-emerald-400"><i
+                                    class="fa-solid fa-cloud"></i>Infra</span>
+                        </div>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="skill-pill highlight-new"><i class="devicon-docker-plain colored"></i>Docker
+                                &amp; Compose</span>
+                            <span class="skill-pill highlight-new"><i
+                                    class="devicon-kubernetes-plain colored"></i>Kubernetes (K8s)</span>
+                            <span class="skill-pill highlight-new"><i
+                                    class="devicon-jenkins-line text-rose-400"></i>Jenkins</span>
+                            <span class="skill-pill highlight-new"><i
+                                    class="fa-solid fa-shield-cat text-indigo-400"></i>Zuul Gating</span>
+                            <span class="skill-pill highlight-new"><i
+                                    class="fa-solid fa-code-pull-request text-emerald-400"></i>Gerrit Code Review</span>
+                            <span class="skill-pill highlight-new"><i
+                                    class="devicon-githubactions-plain colored"></i>GitHub Actions</span>
+                            <span class="skill-pill"><i class="devicon-azure-plain colored"></i>Azure App Services &amp;
+                                Functions</span>
+                            <span class="skill-pill"><i class="fa-solid fa-vault text-sky-400"></i>Azure Key Vault &amp;
+                                VM</span>
+                            <span class="skill-pill"><i class="fa-solid fa-box-archive text-cyan-400"></i>Azure
+                                Containers / Blobs</span>
+                            <span class="skill-pill"><i class="fa-solid fa-infinity text-sky-400"></i>Azure DevOps &amp;
+                                CI/CD</span>
+                            <span class="skill-pill"><i class="fa-brands fa-aws text-amber-400"></i>AWS EC2 / S3 /
+                                RDS</span>
+                            <span class="skill-pill"><i class="devicon-git-plain colored"></i>Git / GitHub / Bitbucket /
+                                TFS</span>
+                            <span class="skill-pill"><i class="fa-solid fa-server text-slate-400"></i>IIS</span>
+                        </div>
+                    </div>
 
-          <!-- 4. Databases & Observability -->
-          <div class="glass-card rounded-2xl p-6 skill-group" data-category="data">
-            <div class="flex items-center justify-between mb-4 pb-3 border-b border-slate-800">
-              <div class="flex items-center gap-3">
-                <i class="devicon-postgresql-plain colored text-2xl"></i>
-                <h3 class="font-display text-lg font-bold text-white">Databases &amp; Observability</h3>
-              </div>
-              <span class="inline-flex items-center gap-1 font-mono text-[11px] text-rose-400"><i class="fa-solid fa-database"></i>Data</span>
-            </div>
-            <div class="flex flex-wrap gap-2">
-              <span class="skill-pill"><i class="devicon-microsoftsqlserver-plain colored"></i>MS SQL Server / T-SQL</span>
-              <span class="skill-pill highlight-new"><i class="devicon-postgresql-plain colored"></i>PostgreSQL (PgSQL)</span>
-              <span class="skill-pill"><i class="devicon-mysql-plain colored"></i>MySQL</span>
-              <span class="skill-pill"><i class="devicon-redis-plain colored"></i>Redis</span>
-              <span class="skill-pill"><i class="devicon-azure-plain colored"></i>Azure SQL Databases</span>
-              <span class="skill-pill highlight-new"><i class="fa-solid fa-layer-group text-cyan-400"></i>Polyglot Persistence</span>
-              <span class="skill-pill"><i class="fa-solid fa-table-columns text-amber-400"></i>Stored Procedures &amp; Indexing</span>
-              <span class="skill-pill"><i class="fa-solid fa-gauge-high text-emerald-400"></i>SQL Performance Tuning</span>
-              <span class="skill-pill"><i class="fa-solid fa-chart-pie text-indigo-400"></i>SSRS</span>
-              <span class="skill-pill highlight-new"><i class="devicon-prometheus-original colored"></i>Prometheus</span>
-              <span class="skill-pill highlight-new"><i class="devicon-grafana-plain colored"></i>Grafana</span>
-              <span class="skill-pill highlight-new"><i class="devicon-sentry-original text-purple-300"></i>Sentry</span>
-              <span class="skill-pill highlight-new"><i class="fa-solid fa-file-lines text-slate-300"></i>NLog</span>
-            </div>
-          </div>
+                    <!-- 4. Databases & Observability -->
+                    <div class="glass-card rounded-2xl p-6 skill-group" data-category="data">
+                        <div class="flex items-center justify-between mb-4 pb-3 border-b border-slate-800">
+                            <div class="flex items-center gap-3">
+                                <i class="devicon-postgresql-plain colored text-2xl"></i>
+                                <h3 class="font-display text-lg font-bold text-white">Databases &amp; Observability</h3>
+                            </div>
+                            <span class="inline-flex items-center gap-1 font-mono text-[11px] text-rose-400"><i
+                                    class="fa-solid fa-database"></i>Data</span>
+                        </div>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="skill-pill"><i class="devicon-microsoftsqlserver-plain colored"></i>MS SQL
+                                Server / T-SQL</span>
+                            <span class="skill-pill highlight-new"><i
+                                    class="devicon-postgresql-plain colored"></i>PostgreSQL (PgSQL)</span>
+                            <span class="skill-pill"><i class="devicon-mysql-plain colored"></i>MySQL</span>
+                            <span class="skill-pill"><i class="devicon-redis-plain colored"></i>Redis</span>
+                            <span class="skill-pill"><i class="devicon-azure-plain colored"></i>Azure SQL
+                                Databases</span>
+                            <span class="skill-pill highlight-new"><i
+                                    class="fa-solid fa-layer-group text-cyan-400"></i>Polyglot Persistence</span>
+                            <span class="skill-pill"><i class="fa-solid fa-table-columns text-amber-400"></i>Stored
+                                Procedures &amp; Indexing</span>
+                            <span class="skill-pill"><i class="fa-solid fa-gauge-high text-emerald-400"></i>SQL
+                                Performance Tuning</span>
+                            <span class="skill-pill"><i class="fa-solid fa-chart-pie text-indigo-400"></i>SSRS</span>
+                            <span class="skill-pill highlight-new"><i
+                                    class="devicon-prometheus-original colored"></i>Prometheus</span>
+                            <span class="skill-pill highlight-new"><i
+                                    class="devicon-grafana-plain colored"></i>Grafana</span>
+                            <span class="skill-pill highlight-new"><i
+                                    class="devicon-sentry-original text-purple-300"></i>Sentry</span>
+                            <span class="skill-pill highlight-new"><i
+                                    class="fa-solid fa-file-lines text-slate-300"></i>NLog</span>
+                        </div>
+                    </div>
 
-          <!-- 5. Frontend -->
-          <div class="glass-card rounded-2xl p-6 skill-group" data-category="frontend">
-            <div class="flex items-center justify-between mb-4 pb-3 border-b border-slate-800">
-              <div class="flex items-center gap-3">
-                <i class="devicon-react-original colored text-2xl"></i>
-                <h3 class="font-display text-lg font-bold text-white">Frontend &amp; Web UI</h3>
-              </div>
-              <span class="inline-flex items-center gap-1 font-mono text-[11px] text-sky-400"><i class="fa-solid fa-display"></i>UI</span>
-            </div>
-            <div class="flex flex-wrap gap-2">
-              <span class="skill-pill"><i class="devicon-react-original colored"></i>ReactJS</span>
-              <span class="skill-pill"><i class="devicon-angularjs-plain colored"></i>Angular / AngularJS (XLTS)</span>
-              <span class="skill-pill"><i class="devicon-javascript-plain colored"></i>JavaScript</span>
-              <span class="skill-pill"><i class="devicon-html5-plain colored"></i>HTML5</span>
-              <span class="skill-pill"><i class="devicon-css3-plain colored"></i>CSS3</span>
-              <span class="skill-pill"><i class="devicon-bootstrap-plain colored"></i>Bootstrap 3/4/5</span>
-              <span class="skill-pill"><i class="devicon-jquery-plain colored"></i>jQuery</span>
-              <span class="skill-pill"><i class="fa-solid fa-bolt-lightning text-amber-400"></i>KnockoutJS</span>
-              <span class="skill-pill"><i class="fa-solid fa-brackets-curly text-cyan-400"></i>AJAX / JSON / XML</span>
-              <span class="skill-pill"><i class="devicon-npm-original-wordmark colored"></i>Gulp &amp; NPM</span>
-            </div>
-          </div>
+                    <!-- 5. Frontend -->
+                    <div class="glass-card rounded-2xl p-6 skill-group" data-category="frontend">
+                        <div class="flex items-center justify-between mb-4 pb-3 border-b border-slate-800">
+                            <div class="flex items-center gap-3">
+                                <i class="devicon-react-original colored text-2xl"></i>
+                                <h3 class="font-display text-lg font-bold text-white">Frontend &amp; Web UI</h3>
+                            </div>
+                            <span class="inline-flex items-center gap-1 font-mono text-[11px] text-sky-400"><i
+                                    class="fa-solid fa-display"></i>UI</span>
+                        </div>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="skill-pill"><i class="devicon-react-original colored"></i>ReactJS</span>
+                            <span class="skill-pill"><i class="devicon-angularjs-plain colored"></i>Angular / AngularJS
+                                (XLTS)</span>
+                            <span class="skill-pill"><i class="devicon-javascript-plain colored"></i>JavaScript</span>
+                            <span class="skill-pill"><i class="devicon-html5-plain colored"></i>HTML5</span>
+                            <span class="skill-pill"><i class="devicon-css3-plain colored"></i>CSS3</span>
+                            <span class="skill-pill"><i class="devicon-bootstrap-plain colored"></i>Bootstrap
+                                3/4/5</span>
+                            <span class="skill-pill"><i class="devicon-jquery-plain colored"></i>jQuery</span>
+                            <span class="skill-pill"><i
+                                    class="fa-solid fa-bolt-lightning text-amber-400"></i>KnockoutJS</span>
+                            <span class="skill-pill"><i class="fa-solid fa-brackets-curly text-cyan-400"></i>AJAX / JSON
+                                / XML</span>
+                            <span class="skill-pill"><i class="devicon-npm-original-wordmark colored"></i>Gulp &amp;
+                                NPM</span>
+                        </div>
+                    </div>
 
-          <!-- 6. AI Tools, Methodologies & IDEs -->
-          <div class="glass-card rounded-2xl p-6 skill-group" data-category="ai">
-            <div class="flex items-center justify-between mb-4 pb-3 border-b border-slate-800">
-              <div class="flex items-center gap-3">
-                <i class="fa-solid fa-robot text-amber-400 text-xl"></i>
-                <h3 class="font-display text-lg font-bold text-white">AI Engineering, Process &amp; Tools</h3>
-              </div>
-              <span class="inline-flex items-center gap-1 font-mono text-[11px] text-amber-400"><i class="fa-solid fa-rocket"></i>Velocity</span>
+                    <!-- 6. AI Tools, Methodologies & IDEs -->
+                    <div class="glass-card rounded-2xl p-6 skill-group" data-category="ai">
+                        <div class="flex items-center justify-between mb-4 pb-3 border-b border-slate-800">
+                            <div class="flex items-center gap-3">
+                                <i class="fa-solid fa-robot text-amber-400 text-xl"></i>
+                                <h3 class="font-display text-lg font-bold text-white">AI Engineering, Process &amp;
+                                    Tools</h3>
+                            </div>
+                            <span class="inline-flex items-center gap-1 font-mono text-[11px] text-amber-400"><i
+                                    class="fa-solid fa-rocket"></i>Velocity</span>
+                        </div>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="skill-pill highlight-new"><i
+                                    class="fa-solid fa-wand-magic-sparkles text-amber-400"></i>Devin</span>
+                            <span class="skill-pill highlight-new"><i
+                                    class="fa-solid fa-wind text-cyan-400"></i>Windsurf</span>
+                            <span class="skill-pill highlight-new"><i class="fa-solid fa-brain text-indigo-400"></i>AI
+                                Agentic Workflows</span>
+                            <span class="skill-pill highlight-new"><i
+                                    class="fa-solid fa-robot text-emerald-400"></i>AI-Assisted Engineering</span>
+                            <span class="skill-pill"><i class="fa-solid fa-arrows-spin text-sky-400"></i>Agile &amp;
+                                Scrum</span>
+                            <span class="skill-pill"><i class="devicon-jira-plain colored"></i>JIRA &amp; VSTS</span>
+                            <span class="skill-pill"><i class="devicon-visualstudio-plain colored"></i>Visual
+                                Studio</span>
+                            <span class="skill-pill"><i class="devicon-vscode-plain colored"></i>VS Code</span>
+                        </div>
+                    </div>
+                </div>
             </div>
-            <div class="flex flex-wrap gap-2">
-              <span class="skill-pill highlight-new"><i class="fa-solid fa-wand-magic-sparkles text-amber-400"></i>Devin</span>
-              <span class="skill-pill highlight-new"><i class="fa-solid fa-wind text-cyan-400"></i>Windsurf</span>
-              <span class="skill-pill highlight-new"><i class="fa-solid fa-brain text-indigo-400"></i>AI Agentic Workflows</span>
-              <span class="skill-pill highlight-new"><i class="fa-solid fa-robot text-emerald-400"></i>AI-Assisted Engineering</span>
-              <span class="skill-pill"><i class="fa-solid fa-arrows-spin text-sky-400"></i>Agile &amp; Scrum</span>
-              <span class="skill-pill"><i class="devicon-jira-plain colored"></i>JIRA &amp; VSTS</span>
-              <span class="skill-pill"><i class="devicon-visualstudio-plain colored"></i>Visual Studio</span>
-              <span class="skill-pill"><i class="devicon-vscode-plain colored"></i>VS Code</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
+        </section>
 
-    <!-- ===================================================================
+        <!-- ===================================================================
          CREDENTIALS & EDUCATION
          =================================================================== -->
-    <section id="credentials" class="relative py-20 px-6 border-t border-slate-800/70 bg-slate-950/60">
-      <div class="max-w-6xl mx-auto">
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
-          <!-- Education -->
-          <div class="lg:col-span-5 glass-card rounded-2xl p-6 reveal-up">
-            <div class="flex items-center gap-3 mb-4">
-              <div class="w-10 h-10 rounded-xl bg-cyan-500/15 border border-cyan-400/30 flex items-center justify-center text-cyan-400">
-                <i class="fa-solid fa-graduation-cap"></i>
-              </div>
-              <div>
-                <span class="font-mono text-[11px] uppercase tracking-wider text-cyan-400">Education</span>
-                <h3 class="font-display text-lg font-bold text-white">Academic Foundation</h3>
-              </div>
-            </div>
-            <h4 class="font-semibold text-white text-base">Bachelor of Technology (B.Tech) in Computer Science</h4>
-            <p class="text-sm text-slate-300 mt-1 flex items-center gap-1.5">
-              <i class="fa-solid fa-building-columns text-cyan-400 text-xs"></i>
-              <span>Techno India NJR Institute of Technology, Udaipur</span>
-            </p>
-            <span class="inline-flex items-center gap-1.5 font-mono text-xs text-slate-400 mt-3 px-2.5 py-1 rounded bg-slate-900 border border-slate-800">
-              <i class="fa-regular fa-calendar text-cyan-400"></i>
-              2012 – 2016
-            </span>
-          </div>
+        <section id="credentials" class="relative py-20 px-6 border-t border-slate-800/70 bg-slate-950/60">
+            <div class="max-w-6xl mx-auto">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+                    <!-- Education -->
+                    <div class="lg:col-span-5 glass-card rounded-2xl p-6 reveal-up">
+                        <div class="flex items-center gap-3 mb-4">
+                            <div
+                                class="w-10 h-10 rounded-xl bg-cyan-500/15 border border-cyan-400/30 flex items-center justify-center text-cyan-400">
+                                <i class="fa-solid fa-graduation-cap"></i>
+                            </div>
+                            <div>
+                                <span
+                                    class="font-mono text-[11px] uppercase tracking-wider text-cyan-400">Education</span>
+                                <h3 class="font-display text-lg font-bold text-white">Academic Foundation</h3>
+                            </div>
+                        </div>
+                        <h4 class="font-semibold text-white text-base">Bachelor of Technology (B.Tech) in Computer
+                            Science</h4>
+                        <p class="text-sm text-slate-300 mt-1 flex items-center gap-1.5">
+                            <i class="fa-solid fa-building-columns text-cyan-400 text-xs"></i>
+                            <span>Techno India NJR Institute of Technology, Udaipur</span>
+                        </p>
+                        <span
+                            class="inline-flex items-center gap-1.5 font-mono text-xs text-slate-400 mt-3 px-2.5 py-1 rounded bg-slate-900 border border-slate-800">
+                            <i class="fa-regular fa-calendar text-cyan-400"></i>
+                            2012 – 2016
+                        </span>
+                    </div>
 
-          <!-- Certifications -->
-          <div class="lg:col-span-7 glass-card rounded-2xl p-6 reveal-up">
-            <div class="flex items-center gap-3 mb-4">
-              <div class="w-10 h-10 rounded-xl bg-indigo-500/15 border border-indigo-400/30 flex items-center justify-center text-indigo-400">
-                <i class="fa-solid fa-certificate"></i>
-              </div>
-              <div>
-                <span class="font-mono text-[11px] uppercase tracking-wider text-indigo-400">Credentials</span>
-                <h3 class="font-display text-lg font-bold text-white">Certifications</h3>
-              </div>
+                    <!-- Certifications -->
+                    <div class="lg:col-span-7 glass-card rounded-2xl p-6 reveal-up">
+                        <div class="flex items-center gap-3 mb-4">
+                            <div
+                                class="w-10 h-10 rounded-xl bg-indigo-500/15 border border-indigo-400/30 flex items-center justify-center text-indigo-400">
+                                <i class="fa-solid fa-certificate"></i>
+                            </div>
+                            <div>
+                                <span
+                                    class="font-mono text-[11px] uppercase tracking-wider text-indigo-400">Credentials</span>
+                                <h3 class="font-display text-lg font-bold text-white">Certifications</h3>
+                            </div>
+                        </div>
+                        <ul class="space-y-2.5 text-sm text-slate-300">
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-award text-amber-400 mt-1"></i>
+                                <span><strong class="text-white">ASP.NET Core in .NET 6:</strong> Dependency Injection
+                                    &amp; Advanced Web APIs</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-award text-cyan-400 mt-1"></i>
+                                <span><strong class="text-white">C#:</strong> Advanced Practices &amp; Threading in
+                                    C#</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-award text-emerald-400 mt-1"></i>
+                                <span><strong class="text-white">EMC Academic Associate:</strong> Cloud Infrastructure
+                                    and Services</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
             </div>
-            <ul class="space-y-2.5 text-sm text-slate-300">
-              <li class="flex items-start gap-2.5">
-                <i class="fa-solid fa-award text-amber-400 mt-1"></i>
-                <span><strong class="text-white">ASP.NET Core in .NET 6:</strong> Dependency Injection &amp; Advanced Web APIs</span>
-              </li>
-              <li class="flex items-start gap-2.5">
-                <i class="fa-solid fa-award text-cyan-400 mt-1"></i>
-                <span><strong class="text-white">C#:</strong> Advanced Practices &amp; Threading in C#</span>
-              </li>
-              <li class="flex items-start gap-2.5">
-                <i class="fa-solid fa-award text-emerald-400 mt-1"></i>
-                <span><strong class="text-white">EMC Academic Associate:</strong> Cloud Infrastructure and Services</span>
-              </li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
+        </section>
 
-    <!-- ===================================================================
+        <!-- ===================================================================
          CONTACT SECTION
          =================================================================== -->
-    <section id="contact" class="relative py-24 px-6 border-t border-slate-800/70">
-      <div class="max-w-4xl mx-auto">
-        <div class="glass-card rounded-3xl p-8 sm:p-12 text-center relative overflow-hidden border-cyan-400/30 reveal-up">
-          <div class="glow-orb w-64 h-64 bg-cyan-500/20 -top-20 -right-20"></div>
-          <div class="relative z-10">
-            <div class="inline-flex items-center justify-center w-14 h-14 rounded-2xl bg-cyan-500/15 border border-cyan-400/30 text-cyan-400 mb-5">
-              <i class="fa-solid fa-paper-plane text-2xl"></i>
-            </div>
-            <h2 class="font-display text-3xl sm:text-4xl font-bold mb-3">
-              Let's Build Something <span class="text-gradient">Resilient</span>
-            </h2>
-            <p class="text-slate-300 max-w-xl mx-auto text-sm sm:text-base mb-8">
-              Open to conversations on distributed systems architecture, Staff Engineering leadership, cloud-native .NET, and AI-powered developer workflows.
-            </p>
+        <section id="contact" class="relative py-24 px-6 border-t border-slate-800/70">
+            <div class="max-w-4xl mx-auto">
+                <div
+                    class="glass-card rounded-3xl p-8 sm:p-12 text-center relative overflow-hidden border-cyan-400/30 reveal-up">
+                    <div class="glow-orb w-64 h-64 bg-cyan-500/20 -top-20 -right-20"></div>
+                    <div class="relative z-10">
+                        <div
+                            class="inline-flex items-center justify-center w-14 h-14 rounded-2xl bg-cyan-500/15 border border-cyan-400/30 text-cyan-400 mb-5">
+                            <i class="fa-solid fa-paper-plane text-2xl"></i>
+                        </div>
+                        <h2 class="font-display text-3xl sm:text-4xl font-bold mb-3">
+                            Let's Build Something <span class="text-gradient">Resilient</span>
+                        </h2>
+                        <p class="text-slate-300 max-w-xl mx-auto text-sm sm:text-base mb-8">
+                            Open to conversations on distributed systems architecture, Staff Engineering leadership,
+                            cloud-native .NET, and AI-powered developer workflows.
+                        </p>
 
-            <div class="flex flex-wrap items-center justify-center gap-3 mb-6">
-              <a href="mailto:piyushsanadhya.ps@gmail.com"
-                class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-gradient-to-r from-cyan-500 to-indigo-500 hover:from-cyan-400 hover:to-indigo-400 text-slate-950 font-semibold text-sm transition">
-                <i class="fa-solid fa-envelope"></i>
-                <span>Email Me</span>
-              </a>
-              <button type="button" id="copy-email-btn" data-copy="piyushsanadhya.ps@gmail.com"
-                class="inline-flex items-center gap-2 px-4 py-3 rounded-xl glass-card hover:border-cyan-400/60 text-slate-200 font-mono text-xs sm:text-sm transition">
-                <i class="fa-regular fa-copy text-cyan-400"></i>
-                <span>piyushsanadhya.ps@gmail.com</span>
-              </button>
-              <a href="https://www.linkedin.com/in/erpiyushsanadhya/" target="_blank" rel="noopener noreferrer"
-                class="inline-flex items-center gap-2 px-5 py-3 rounded-xl glass-card hover:border-indigo-400/60 text-slate-200 font-semibold text-sm transition">
-                <i class="fa-brands fa-linkedin text-indigo-400"></i>
-                <span>LinkedIn</span>
-              </a>
-              <a href="https://github.com/piyushsanadhya" target="_blank" rel="noopener noreferrer"
-                class="inline-flex items-center gap-2 px-5 py-3 rounded-xl glass-card hover:border-slate-400/60 text-slate-200 font-semibold text-sm transition">
-                <i class="fa-brands fa-github"></i>
-                <span>GitHub</span>
-              </a>
-            </div>
+                        <div class="flex flex-wrap items-center justify-center gap-3 mb-6">
+                            <a href="mailto:piyushsanadhya.ps@gmail.com"
+                                class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-gradient-to-r from-cyan-500 to-indigo-500 hover:from-cyan-400 hover:to-indigo-400 text-slate-950 font-semibold text-sm transition">
+                                <i class="fa-solid fa-envelope"></i>
+                                <span>Email Me</span>
+                            </a>
+                            <button type="button" id="copy-email-btn" data-copy="piyushsanadhya.ps@gmail.com"
+                                class="inline-flex items-center gap-2 px-4 py-3 rounded-xl glass-card hover:border-cyan-400/60 text-slate-200 font-mono text-xs sm:text-sm transition">
+                                <i class="fa-regular fa-copy text-cyan-400"></i>
+                                <span>piyushsanadhya.ps@gmail.com</span>
+                            </button>
+                            <a href="https://www.linkedin.com/in/erpiyushsanadhya/" target="_blank"
+                                rel="noopener noreferrer"
+                                class="inline-flex items-center gap-2 px-5 py-3 rounded-xl glass-card hover:border-indigo-400/60 text-slate-200 font-semibold text-sm transition">
+                                <i class="fa-brands fa-linkedin text-indigo-400"></i>
+                                <span>LinkedIn</span>
+                            </a>
+                            <a href="https://github.com/piyushsanadhya" target="_blank" rel="noopener noreferrer"
+                                class="inline-flex items-center gap-2 px-5 py-3 rounded-xl glass-card hover:border-slate-400/60 text-slate-200 font-semibold text-sm transition">
+                                <i class="fa-brands fa-github"></i>
+                                <span>GitHub</span>
+                            </a>
+                        </div>
 
-            <div class="text-xs text-slate-400 font-mono">
-              <button type="button" class="hover:text-cyan-300 transition" data-copy="+91-7891203456">
-                <i class="fa-solid fa-phone mr-1 text-cyan-400"></i>+91-7891203456 (click to copy)
-              </button>
+                        <div class="text-xs text-slate-400 font-mono">
+                            <button type="button" class="hover:text-cyan-300 transition" data-copy="+91-7891203456">
+                                <i class="fa-solid fa-phone mr-1 text-cyan-400"></i>+91-7891203456 (click to copy)
+                            </button>
+                        </div>
+                    </div>
+                </div>
             </div>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
+        </section>
+    </main>
 
-  <!-- ===================================================================
+    <!-- ===================================================================
        FOOTER
        =================================================================== -->
-  <footer class="border-t border-slate-800/80 py-8 px-6 bg-slate-950/90">
-    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm text-slate-400">
-      <div class="flex items-center gap-2">
-        <span class="font-display font-bold text-slate-200">P<span class="text-cyan-400">S</span></span>
-        <span>·</span>
-        <span>© 2026 Piyush Sanadhya. Crafted with GSAP, Tailwind &amp; Modern Web Tech.</span>
-      </div>
-      <div class="flex items-center gap-4">
-        <a href="https://github.com/piyushsanadhya" target="_blank" rel="noopener noreferrer"
-          class="hover:text-cyan-300 transition" aria-label="GitHub">
-          <i class="fa-brands fa-github text-lg"></i>
-        </a>
-        <a href="https://www.linkedin.com/in/erpiyushsanadhya/" target="_blank" rel="noopener noreferrer"
-          class="hover:text-cyan-300 transition" aria-label="LinkedIn">
-          <i class="fa-brands fa-linkedin text-lg"></i>
-        </a>
-        <a href="https://stackoverflow.com/users/6623590/piyush-sanadhya" target="_blank" rel="noopener noreferrer"
-          class="hover:text-amber-400 transition" aria-label="Stack Overflow">
-          <i class="fa-brands fa-stack-overflow text-lg"></i>
-        </a>
-      </div>
-    </div>
-  </footer>
+    <footer class="border-t border-slate-800/80 py-8 px-6 bg-slate-950/90">
+        <div
+            class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm text-slate-400">
+            <div class="flex items-center gap-2">
+                <span class="font-display font-bold text-slate-200">P<span class="text-cyan-400">S</span></span>
+                <span>·</span>
+                <span>© 2026 Piyush Sanadhya</span>
+            </div>
+            <div class="flex items-center gap-4">
+                <a href="https://github.com/piyushsanadhya" target="_blank" rel="noopener noreferrer"
+                    class="hover:text-cyan-300 transition" aria-label="GitHub">
+                    <i class="fa-brands fa-github text-lg"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/erpiyushsanadhya/" target="_blank" rel="noopener noreferrer"
+                    class="hover:text-cyan-300 transition" aria-label="LinkedIn">
+                    <i class="fa-brands fa-linkedin text-lg"></i>
+                </a>
+                <a href="https://stackoverflow.com/users/6623590/piyush-sanadhya" target="_blank"
+                    rel="noopener noreferrer" class="hover:text-amber-400 transition" aria-label="Stack Overflow">
+                    <i class="fa-brands fa-stack-overflow text-lg"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
 
-  <!-- ===================================================================
+    <!-- ===================================================================
        COMMAND PALETTE MODAL (Ctrl+K / Cmd+K)
        =================================================================== -->
-  <div id="cmd-palette-backdrop" class="hidden fixed inset-0 z-[100] bg-black/70 flex items-start justify-center pt-24 px-4">
-    <div class="glass-card w-full max-w-lg rounded-2xl overflow-hidden shadow-2xl border-cyan-400/30">
-      <div class="flex items-center gap-3 px-4 py-3 border-b border-slate-800">
-        <i class="fa-solid fa-terminal text-cyan-400 text-sm"></i>
-        <input id="cmd-input" type="text" placeholder="Type a command or section..."
-          class="w-full bg-transparent text-sm text-white placeholder:text-slate-500 focus:outline-none font-mono">
-        <button id="close-cmd-palette" type="button" class="text-xs font-mono text-slate-400 hover:text-white px-2 py-0.5 rounded bg-slate-800">ESC</button>
-      </div>
-      <div id="cmd-list" class="p-2 max-h-72 overflow-y-auto space-y-1 text-sm">
-        <button type="button" class="cmd-item w-full text-left px-3 py-2 rounded-xl hover:bg-cyan-500/15 flex items-center justify-between text-slate-200" data-action="scroll" data-target="#home">
-          <span><i class="fa-solid fa-house text-cyan-400 w-6"></i>Go to Home</span>
-          <span class="font-mono text-xs text-slate-500">#home</span>
-        </button>
-        <button type="button" class="cmd-item w-full text-left px-3 py-2 rounded-xl hover:bg-cyan-500/15 flex items-center justify-between text-slate-200" data-action="scroll" data-target="#profile">
-          <span><i class="fa-solid fa-user text-cyan-400 w-6"></i>About &amp; Metrics</span>
-          <span class="font-mono text-xs text-slate-500">#profile</span>
-        </button>
-        <button type="button" class="cmd-item w-full text-left px-3 py-2 rounded-xl hover:bg-cyan-500/15 flex items-center justify-between text-slate-200" data-action="scroll" data-target="#impact">
-          <span><i class="fa-solid fa-cubes text-indigo-400 w-6"></i>What I Architect</span>
-          <span class="font-mono text-xs text-slate-500">#impact</span>
-        </button>
-        <button type="button" class="cmd-item w-full text-left px-3 py-2 rounded-xl hover:bg-cyan-500/15 flex items-center justify-between text-slate-200" data-action="scroll" data-target="#experience">
-          <span><i class="fa-solid fa-briefcase text-emerald-400 w-6"></i>Experience Timeline (WD, Mphasis...)</span>
-          <span class="font-mono text-xs text-slate-500">#experience</span>
-        </button>
-        <button type="button" class="cmd-item w-full text-left px-3 py-2 rounded-xl hover:bg-cyan-500/15 flex items-center justify-between text-slate-200" data-action="scroll" data-target="#skill">
-          <span><i class="fa-solid fa-layer-group text-amber-400 w-6"></i>Tech Radar &amp; Skills</span>
-          <span class="font-mono text-xs text-slate-500">#skill</span>
-        </button>
-        <button type="button" class="cmd-item w-full text-left px-3 py-2 rounded-xl hover:bg-cyan-500/15 flex items-center justify-between text-slate-200" data-action="copy" data-value="piyushsanadhya.ps@gmail.com">
-          <span><i class="fa-regular fa-copy text-cyan-400 w-6"></i>Copy Email Address</span>
-          <span class="font-mono text-xs text-slate-500">clipboard</span>
-        </button>
-        <a href="https://github.com/piyushsanadhya" target="_blank" rel="noopener noreferrer"
-          class="cmd-item w-full text-left px-3 py-2 rounded-xl hover:bg-cyan-500/15 flex items-center justify-between text-slate-200">
-          <span><i class="fa-brands fa-github text-slate-200 w-6"></i>Open GitHub Profile</span>
-          <span class="font-mono text-xs text-slate-500">external</span>
-        </a>
-        <a href="https://www.linkedin.com/in/erpiyushsanadhya/" target="_blank" rel="noopener noreferrer"
-          class="cmd-item w-full text-left px-3 py-2 rounded-xl hover:bg-cyan-500/15 flex items-center justify-between text-slate-200">
-          <span><i class="fa-brands fa-linkedin text-indigo-400 w-6"></i>Open LinkedIn Profile</span>
-          <span class="font-mono text-xs text-slate-500">external</span>
-        </a>
-      </div>
+    <div id="cmd-palette-backdrop"
+        class="hidden fixed inset-0 z-[100] bg-black/70 flex items-start justify-center pt-24 px-4">
+        <div class="glass-card w-full max-w-lg rounded-2xl overflow-hidden shadow-2xl border-cyan-400/30">
+            <div class="flex items-center gap-3 px-4 py-3 border-b border-slate-800">
+                <i class="fa-solid fa-terminal text-cyan-400 text-sm"></i>
+                <input id="cmd-input" type="text" placeholder="Type a command or section..."
+                    class="w-full bg-transparent text-sm text-white placeholder:text-slate-500 focus:outline-none font-mono">
+                <button id="close-cmd-palette" type="button"
+                    class="text-xs font-mono text-slate-400 hover:text-white px-2 py-0.5 rounded bg-slate-800">ESC</button>
+            </div>
+            <div id="cmd-list" class="p-2 max-h-72 overflow-y-auto space-y-1 text-sm">
+                <button type="button"
+                    class="cmd-item w-full text-left px-3 py-2 rounded-xl hover:bg-cyan-500/15 flex items-center justify-between text-slate-200"
+                    data-action="scroll" data-target="#home">
+                    <span><i class="fa-solid fa-house text-cyan-400 w-6"></i>Go to Home</span>
+                    <span class="font-mono text-xs text-slate-500">#home</span>
+                </button>
+                <button type="button"
+                    class="cmd-item w-full text-left px-3 py-2 rounded-xl hover:bg-cyan-500/15 flex items-center justify-between text-slate-200"
+                    data-action="scroll" data-target="#profile">
+                    <span><i class="fa-solid fa-user text-cyan-400 w-6"></i>About &amp; Metrics</span>
+                    <span class="font-mono text-xs text-slate-500">#profile</span>
+                </button>
+                <button type="button"
+                    class="cmd-item w-full text-left px-3 py-2 rounded-xl hover:bg-cyan-500/15 flex items-center justify-between text-slate-200"
+                    data-action="scroll" data-target="#impact">
+                    <span><i class="fa-solid fa-cubes text-indigo-400 w-6"></i>What I Architect</span>
+                    <span class="font-mono text-xs text-slate-500">#impact</span>
+                </button>
+                <button type="button"
+                    class="cmd-item w-full text-left px-3 py-2 rounded-xl hover:bg-cyan-500/15 flex items-center justify-between text-slate-200"
+                    data-action="scroll" data-target="#experience">
+                    <span><i class="fa-solid fa-briefcase text-emerald-400 w-6"></i>Experience Timeline (WD,
+                        Mphasis...)</span>
+                    <span class="font-mono text-xs text-slate-500">#experience</span>
+                </button>
+                <button type="button"
+                    class="cmd-item w-full text-left px-3 py-2 rounded-xl hover:bg-cyan-500/15 flex items-center justify-between text-slate-200"
+                    data-action="scroll" data-target="#skill">
+                    <span><i class="fa-solid fa-layer-group text-amber-400 w-6"></i>Tech Radar &amp; Skills</span>
+                    <span class="font-mono text-xs text-slate-500">#skill</span>
+                </button>
+                <button type="button"
+                    class="cmd-item w-full text-left px-3 py-2 rounded-xl hover:bg-cyan-500/15 flex items-center justify-between text-slate-200"
+                    data-action="copy" data-value="piyushsanadhya.ps@gmail.com">
+                    <span><i class="fa-regular fa-copy text-cyan-400 w-6"></i>Copy Email Address</span>
+                    <span class="font-mono text-xs text-slate-500">clipboard</span>
+                </button>
+                <a href="https://github.com/piyushsanadhya" target="_blank" rel="noopener noreferrer"
+                    class="cmd-item w-full text-left px-3 py-2 rounded-xl hover:bg-cyan-500/15 flex items-center justify-between text-slate-200">
+                    <span><i class="fa-brands fa-github text-slate-200 w-6"></i>Open GitHub Profile</span>
+                    <span class="font-mono text-xs text-slate-500">external</span>
+                </a>
+                <a href="https://www.linkedin.com/in/erpiyushsanadhya/" target="_blank" rel="noopener noreferrer"
+                    class="cmd-item w-full text-left px-3 py-2 rounded-xl hover:bg-cyan-500/15 flex items-center justify-between text-slate-200">
+                    <span><i class="fa-brands fa-linkedin text-indigo-400 w-6"></i>Open LinkedIn Profile</span>
+                    <span class="font-mono text-xs text-slate-500">external</span>
+                </a>
+            </div>
+        </div>
     </div>
-  </div>
 
-  <!-- Toast Notification -->
-  <div id="toast" class="fixed bottom-6 right-6 z-[110] glass-card px-4 py-2.5 rounded-xl border-emerald-400/50 text-sm text-emerald-300 flex items-center gap-2 shadow-xl">
-    <i class="fa-solid fa-circle-check"></i>
-    <span id="toast-msg">Copied to clipboard!</span>
-  </div>
+    <!-- Toast Notification -->
+    <div id="toast"
+        class="fixed bottom-6 right-6 z-[110] glass-card px-4 py-2.5 rounded-xl border-emerald-400/50 text-sm text-emerald-300 flex items-center gap-2 shadow-xl">
+        <i class="fa-solid fa-circle-check"></i>
+        <span id="toast-msg">Copied to clipboard!</span>
+    </div>
 
-  <!-- ===================================================================
+    <!-- ===================================================================
        SCRIPTS: GSAP, Lenis, tsParticles, Typed.js, App Logic
        =================================================================== -->
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollToPlugin.min.js"></script>
-  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/tsparticles@2.12.0/tsparticles.bundle.min.js"></script>
-  <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
-  <script src="script/app.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollToPlugin.min.js"></script>
+    <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/tsparticles@2.12.0/tsparticles.bundle.min.js"></script>
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script src="script/app.js"></script>
 </body>
 
 </html>
